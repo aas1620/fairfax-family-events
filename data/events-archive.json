@@ -2695,5 +2695,35 @@
     "sourceUrl": "https://greatcountryfarms.com/pumpkin-harvest",
     "source": "great-country-farms",
     "lastUpdated": "2026-01-18"
+  },
+  {
+    "id": "first-sunrise-hike-of-the-year-jan01",
+    "title": "First Sunrise Hike of the Year",
+    "description": "Take a hike with a naturalist in the early morning to view the…",
+    "type": "one-time",
+    "startDate": "2026-01-01T06:30:00",
+    "endDate": "2026-01-01T08:00:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/first-sunrise-hike/010127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-11-28"
   }
 ]

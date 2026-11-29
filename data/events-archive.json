@@ -2725,5 +2725,131 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/first-sunrise-hike/010127",
     "source": "fairfax-parks",
     "lastUpdated": "2026-11-28"
+  },
+  {
+    "id": "first-hike-of-the-year-jan01",
+    "title": "First Hike of the Year",
+    "description": "Start the new year with a naturalist-led hike around the lake. All…",
+    "type": "one-time",
+    "startDate": "2026-01-01T13:00:00",
+    "endDate": "2026-01-01T14:30:00",
+    "venue": "Lake Fairfax Park",
+    "address": "1400 Lake Fairfax Dr",
+    "city": "Reston",
+    "coordinates": {
+      "lat": 38.9614,
+      "lng": -77.3419
+    },
+    "activityTypes": [
+      "science",
+      "arts",
+      "adventure",
+      "seasonal"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-fairfax/first-hike-year/010127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-11-29"
+  },
+  {
+    "id": "hot-cocoa-wetland-night-hike-jan01",
+    "title": "Hot Cocoa Wetland Night Hike",
+    "description": "Sip hot cocoa and join a naturalist for a special winter wonder…",
+    "type": "one-time",
+    "startDate": "2026-01-01T16:00:00",
+    "endDate": "2026-01-01T17:30:00",
+    "venue": "Huntley Meadows Park",
+    "address": "3701 Lockheed Blvd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7567,
+      "lng": -77.0989
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/hot-cocoa-wetland-night-hike/010127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-11-29"
+  },
+  {
+    "id": "first-sunset-hike-of-the-year-jan01",
+    "title": "First Sunset Hike of the Year",
+    "description": "Take a hike with a naturalist in the evening to view the stunning…",
+    "type": "one-time",
+    "startDate": "2026-01-01T16:00:00",
+    "endDate": "2026-01-01T17:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/first-sunset-hike/010127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-11-29"
+  },
+  {
+    "id": "to-build-a-fire-jan02",
+    "title": "To Build a Fire",
+    "description": "Learn the science and art of building a fire and then test your skill…",
+    "type": "one-time",
+    "startDate": "2026-01-02T11:00:00",
+    "endDate": "2026-01-02T12:30:00",
+    "venue": "Riverbend Park",
+    "address": "8700 Potomac Hills St",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 39.0178,
+      "lng": -77.2447
+    },
+    "activityTypes": [
+      "science",
+      "arts",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/to-build-fire/010227",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-11-29"
   }
 ]

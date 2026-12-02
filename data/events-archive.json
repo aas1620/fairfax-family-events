@@ -2851,5 +2851,95 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/to-build-fire/010227",
     "source": "fairfax-parks",
     "lastUpdated": "2026-11-29"
+  },
+  {
+    "id": "going-green-workshop-regenerat-jan02",
+    "title": "Going Green Workshop - Regenerative Agriculture",
+    "description": "Explore the 5 parameters of what makes a food system truly green and…",
+    "type": "one-time",
+    "startDate": "2026-01-02T13:00:00",
+    "endDate": "2026-01-02T14:30:00",
+    "venue": "Riverbend Park",
+    "address": "8700 Potomac Hills St",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 39.0178,
+      "lng": -77.2447
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 14,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/going-green-workshop/010227",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": "lib-scavenger-hunt-pohick-reg-20261201",
+    "title": "Scavenger Hunt!",
+    "description": "ll Day Event Pohick Regional Library Some animals change colors to camouflage during winter. Find these summer animals in their winter coats/feathers! Then return to the desk to receive a sticker!",
+    "type": "one-time",
+    "startDate": "2026-12-01T00:00",
+    "endDate": "2026-12-01T23:59",
+    "venue": "Pohick Regional Library",
+    "address": "6450 Sydenstricker Rd",
+    "city": "Burke",
+    "coordinates": {
+      "lat": 38.7511,
+      "lng": -77.2717
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18050060",
+    "source": "library",
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": "lib-letters-to-santa-herndon-fo-20261201",
+    "title": "Letters to Santa",
+    "description": "Herndon Fortnightly Library Drop in and write a letter to Santa to celebrate the holiday season!",
+    "type": "one-time",
+    "startDate": "2026-12-01T10:00",
+    "endDate": "2026-12-01T18:00",
+    "venue": "Herndon Fortnightly Library",
+    "address": "768 Center St",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9697,
+      "lng": -77.3856
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17913441",
+    "source": "library",
+    "lastUpdated": "2026-12-02"
   }
 ]

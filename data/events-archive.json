@@ -2941,5 +2941,37 @@
     "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17913441",
     "source": "library",
     "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": "campfire-saturdays-stargazing-jan02",
+    "title": "Campfire Saturdays - Stargazing",
+    "description": "Enjoy an evening in the woods and learn about the constellations,…",
+    "type": "one-time",
+    "startDate": "2026-01-02T17:00:00",
+    "endDate": "2026-01-02T18:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "science",
+      "adventure",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/campfire-saturdays-stargazing/010227",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-03"
   }
 ]

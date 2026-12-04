@@ -2973,5 +2973,36 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/campfire-saturdays-stargazing/010227",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-03"
+  },
+  {
+    "id": "flying-squirrel-campfire-jan03",
+    "title": "Flying Squirrel Campfire",
+    "description": "Enjoy an evening around the campfire, toasting marshmallows over the…",
+    "type": "one-time",
+    "startDate": "2026-01-03T19:00:00",
+    "endDate": "2026-01-03T20:30:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/flying-squirrel-campfire/010327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-04"
   }
 ]

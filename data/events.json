@@ -659,12 +659,12 @@
     "lastUpdated": "2026-01-15"
   },
   {
-    "id": "lib-friends-of-burke-centre-l-burke-cent-20261203",
+    "id": "lib-friends-of-burke-centre-l-burke-cent-20261204",
     "title": "Friends of Burke Centre Library's Winter Book Sale",
     "description": "ll Day Event Burke Centre Library Come shop our large selection of gift quality books, DVDs, CDs, and more for all ages and interests! For more information, please call 703-249-1520, ext. 4. All Ages",
     "type": "one-time",
-    "startDate": "2026-12-03T00:00",
-    "endDate": "2026-12-03T23:59",
+    "startDate": "2026-12-04T00:00",
+    "endDate": "2026-12-04T23:59",
     "venue": "Burke Centre Library",
     "address": "5935 Freds Oak Rd",
     "city": "Burke",
@@ -684,17 +684,47 @@
       "per": "free"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18055346",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17170523",
     "source": "library",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
-    "id": "lib-tysons-library-friends-qu-tysons-pim-20261203",
+    "id": "lib-playdate-cafe-thomas-jef-20261204",
+    "title": "Playdate Cafe",
+    "description": "Thomas Jefferson Meeting Room 1, Thomas Jefferson Meeting Room 2 Thomas Jefferson Library Playdate cafe is our regular weekly time for kids and adults to enjoy free-play and socialize in an informal setting - blocks, cars, puppets, music, and more. Ages 0-5 with caregiver. No registration required.",
+    "type": "one-time",
+    "startDate": "2026-12-04T10:00",
+    "endDate": "2026-12-04T11:00",
+    "venue": "Thomas Jefferson Library",
+    "address": "7415 Arlington Blvd",
+    "city": "Falls Church",
+    "coordinates": {
+      "lat": 38.8658,
+      "lng": -77.1911
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17135721",
+    "source": "library",
+    "lastUpdated": "2026-12-04"
+  },
+  {
+    "id": "lib-tysons-library-friends-qu-tysons-pim-20261204",
     "title": "Tysons Library Friends Quarterly Book & Media Sale",
     "description": "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2, Tysons-Pimmit Conference Room Tysons-Pimmit Regional Library Browse our large selection of books and media for all ages and interests! Proceeds benefit the Tysons-Pimmit Regional Library and related activities. Volunteers to assist with the sale are welcome and needed! Donations made at least a week before the book and media sale are appreciated. Email us or call 703-338-3307 for additional information.",
     "type": "one-time",
-    "startDate": "2026-12-03T10:00",
-    "endDate": "2026-12-03T17:00",
+    "startDate": "2026-12-04T10:00",
+    "endDate": "2026-12-04T17:00",
     "venue": "Tysons-Pimmit Regional Library",
     "address": "7584 Leesburg Pike",
     "city": "Falls Church",
@@ -714,86 +744,27 @@
       "per": "free"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16308245",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16308249",
     "source": "library",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
-    "id": "lib-baby-lapsit-storytime-thomas-jef-20261203",
-    "title": "Baby Lapsit Storytime",
-    "description": "Thomas Jefferson Meeting Room 1, Thomas Jefferson Meeting Room 2 Thomas Jefferson Library Bond with your baby through songs, movement, and storytelling! Baby Lapsit Storytime is designed for the youngest learners - bounce along to fun songs, stories, and fingerplays all while building an early literacy foundation. Tickets will be available on a first-come-first-served basis beginning at 10:15 AM. Ages 0-18 months with adult.",
+    "id": "lib-my-gym-fitness-storytime-oakton-lib-20261204",
+    "title": "My Gym Fitness Storytime",
+    "description": "resenter: Talia Carter Oakton Meeting Room 1, Oakton Meeting Room 2 Oakton Library Oakton Library is hosting two fun 30 minute interactive caregiver and me classes for our library families. Join us each month at 10:00 or 10:30 for singing, dancing, gymnastics and lots of fun! Ages 2-5 with caregiver. Limited to 20 seats. Get tickets at the information desk on the day of the program, 30 minutes before the program.",
     "type": "one-time",
-    "startDate": "2026-12-03T10:30",
-    "endDate": "2026-12-03T11:00",
-    "venue": "Thomas Jefferson Library",
-    "address": "7415 Arlington Blvd",
-    "city": "Falls Church",
+    "startDate": "2026-12-04T10:10",
+    "endDate": "2026-12-04T10:40",
+    "venue": "Oakton Library",
+    "address": "10304 Lynnhaven Pl",
+    "city": "Oakton",
     "coordinates": {
-      "lat": 38.8658,
-      "lng": -77.1911
+      "lat": 38.8867,
+      "lng": -77.3006
     },
     "activityTypes": [
-      "educational"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17858618",
-    "source": "library",
-    "lastUpdated": "2026-12-03"
-  },
-  {
-    "id": "lib-baby-rhyme-time-martha-was-20261203",
-    "title": "Baby Rhyme Time",
-    "description": "Registration required. Martha Washington Meeting Room Martha Washington Library This lapsit story and song time is for the youngest patrons and their caregivers. Age birth - 17 months with adult. Please register children only. If you have questions about the appropriate age for a program, its content, or accommodations, please call the branch at 703-768-6700 (option 4).",
-    "type": "one-time",
-    "startDate": "2026-12-03T10:30",
-    "endDate": "2026-12-03T11:00",
-    "venue": "Martha Washington Library",
-    "address": "6614 Fort Hunt Rd",
-    "city": "Alexandria",
-    "coordinates": {
-      "lat": 38.7342,
-      "lng": -77.0578
-    },
-    "activityTypes": [
-      "educational"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17672459",
-    "source": "library",
-    "lastUpdated": "2026-12-03"
-  },
-  {
-    "id": "lib-preschool-storytime-sherwood-r-20261203",
-    "title": "Preschool Storytime",
-    "description": "Registration required. resenter: Natalie Sherwood Meeting Room Sherwood Regional Library Join us for stories, songs, movement, and early literacy fun for preschoolers! For ages 3-5 with caregiver. Registration is required. Siblings are welcome, but please register only the child aged 3-5 years.",
-    "type": "one-time",
-    "startDate": "2026-12-03T10:30",
-    "endDate": "2026-12-03T11:00",
-    "venue": "Sherwood Regional Library",
-    "address": "2501 Sherwood Hall Ln",
-    "city": "Alexandria",
-    "coordinates": {
-      "lat": 38.7483,
-      "lng": -77.0736
-    },
-    "activityTypes": [
-      "educational"
+      "educational",
+      "music"
     ],
     "ageRange": {
       "min": 3,
@@ -803,18 +774,18 @@
       "amount": 0,
       "per": "free"
     },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15692796",
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17672233",
     "source": "library",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
-    "id": "lib-bilingual-spanish-english-city-of-fa-20261203",
-    "title": "Bilingual (Spanish-English) Storytime",
-    "description": "resenter: City of Fairfax Regional Library Staff City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library Hola amigos! Hi Friends! Do you enjoy singing and dancing to silly songs and listening to stories in Spanish and English? Ages 0 &ndash; 5 &iquest;Te encantas cantar y bailar con canciones divertidas y escuchar cuentos en espa&ntilde;ol e ingl&eacute;s? Edades 0 - 5 Registration No registration No es necesario registrarse.",
+    "id": "lib-sensory-friendly-storytim-city-of-fa-20261204",
+    "title": "Sensory-Friendly Storytime with ITC",
+    "description": "Registration required. City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library A welcoming space! Our friends from the Infant and Toddler Connection will join us for a Sensory-friendly Storytime full of books, songs, and rhymes to help engage kids and grownups. Gross motor skills, fine motor skills, rhythm, and rhyme are featured in a space safe for kids to be themselves. Children and their grownups are encouraged to engage with the stories and activ",
     "type": "one-time",
-    "startDate": "2026-12-03T10:30",
-    "endDate": "2026-12-03T11:15",
+    "startDate": "2026-12-04T10:30",
+    "endDate": "2026-12-04T11:00",
     "venue": "City of Fairfax Regional Library",
     "address": "10360 North St",
     "city": "Fairfax",
@@ -834,77 +805,17 @@
       "per": "free"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16683695",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16939165",
     "source": "library",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
-    "id": "lib-sensory-storytime-kings-park-20261203",
-    "title": "Sensory Storytime",
-    "description": "Registration required. Kings Park Meeting Room Kings Park Library Join us for this inclusive storytime experience with stories, songs, and sensory-focused activities. This storytime is designed to be a welcoming space for neurodivergent children such as those with autism, ADHD, or sensory processing disorders. As such, there will be lower attendance, songs focused on repetition, and toys geared to promote sensory regulation. Children with sensory needs are highly encouraged to attend. Ages 2 and",
+    "id": "lib-library-playdate-at-hernd-herndon-fo-20261204",
+    "title": "Library Playdate at Herndon Library",
+    "description": "Herndon Fortnightly Meeting Room Herndon Fortnightly Library Children from 0-5 can come to play with toys and meet new friends. Caregivers will have an opportunity to socialize as well. A caregiver must accompany the child.",
     "type": "one-time",
-    "startDate": "2026-12-03T10:30",
-    "endDate": "2026-12-03T11:15",
-    "venue": "Kings Park Library",
-    "address": "9000 Burke Lake Rd",
-    "city": "Burke",
-    "coordinates": {
-      "lat": 38.8061,
-      "lng": -77.2803
-    },
-    "activityTypes": [
-      "educational"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17034906",
-    "source": "library",
-    "lastUpdated": "2026-12-03"
-  },
-  {
-    "id": "lib-toddler-storytime-richard-by-20261203",
-    "title": "Toddler Storytime",
-    "description": "Richard Byrd Meeting Room 1, Richard Byrd Meeting Room 2 Richard Byrd Library Join us for stories, songs, rhymes, and movement activities for active tots and twos. Have fun together while building an early literacy foundation. Ages 18 - 35 months with an adult. No registration required.",
-    "type": "one-time",
-    "startDate": "2026-12-03T10:30",
-    "endDate": "2026-12-03T11:15",
-    "venue": "Richard Byrd Library",
-    "address": "7250 Commerce St",
-    "city": "Springfield",
-    "coordinates": {
-      "lat": 38.7736,
-      "lng": -77.1806
-    },
-    "activityTypes": [
-      "educational"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17119674",
-    "source": "library",
-    "lastUpdated": "2026-12-03"
-  },
-  {
-    "id": "lib-toddlers-twos-storytime-a-herndon-fo-20261203",
-    "title": "Toddlers & Twos Storytime at Herndon Library",
-    "description": "Herndon Fortnightly Meeting Room Herndon Fortnightly Library Enjoy an early literacy storytime geared towards toddlers, with stories, songs and fingerplays. Ages 18-36 months with adult. No registration. Space is limited. Please arrive early. Late arrivals are not guaranteed admission. --- Tips for a Successful Storytime Sit, sing, & listen to stories together. The more you participate in storytime, the more children will participate, enjoy, and learn from storytime. Please be timely. Storytimes",
-    "type": "one-time",
-    "startDate": "2026-12-03T10:30",
-    "endDate": "2026-12-03T11:30",
+    "startDate": "2026-12-04T10:30",
+    "endDate": "2026-12-04T11:30",
     "venue": "Herndon Fortnightly Library",
     "address": "768 Center St",
     "city": "Herndon",
@@ -913,7 +824,7 @@
       "lng": -77.3856
     },
     "activityTypes": [
-      "educational"
+      "music"
     ],
     "ageRange": {
       "min": 0,
@@ -923,130 +834,42 @@
       "amount": 0,
       "per": "free"
     },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17155774",
-    "source": "library",
-    "lastUpdated": "2026-12-03"
-  },
-  {
-    "id": "lib-hanukkah-traditions-histo-thomas-jef-20261203",
-    "title": "Hanukkah: Traditions, History, and Crafts",
-    "description": "Thomas Jefferson Meeting Room 1, Thomas Jefferson Meeting Room 2 Thomas Jefferson Library Get ready to celebrate Hanukkah with new friends at the library. Hanukkah begins December 5th, 2026! Start the festivities early with a variety of Hanukkah-themed crafts to choose from, a Hanukkah storybook reading, and opportunities for discussion and sharing of memories and traditions. Activities aimed at ages 6-12. Family members of all ages are welcome!",
-    "type": "one-time",
-    "startDate": "2026-12-03T16:00",
-    "endDate": "2026-12-03T17:00",
-    "venue": "Thomas Jefferson Library",
-    "address": "7415 Arlington Blvd",
-    "city": "Falls Church",
-    "coordinates": {
-      "lat": 38.8658,
-      "lng": -77.1911
-    },
-    "activityTypes": [
-      "arts"
-    ],
-    "ageRange": {
-      "min": 5,
-      "max": 12
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
     "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17970058",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17696317",
     "source": "library",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
-    "id": "lib-3d-printing-basics-for-ki-centrevill-20261203",
-    "title": "3D Printing Basics for Kids",
-    "description": "Registration required. Centreville Meeting Room 1 Centreville Regional Library Learn how to create a simple and personalized 3D object using TinkerCAD and then submit a 3D printing request at FCPL. No experience necessary. Registration Required. Ages 7-12. Please register only the child attending. All children aged 8 and under MUST be accompanied by an adult.",
+    "id": "lib-playdate-cafe-ages-0-6-great-fall-20261204",
+    "title": "Playdate Cafe (ages 0-6)",
+    "description": "Registration required. resenter: Jennifer Schrott-Crisman Great Falls Meeting Room Great Falls Library Enjoy free-play and socializing in a casual setting. Light refreshments provided. Ages 0 - 6 with adult. Registration encouraged, but not required. Cosponsored by the Friends of the Great Falls Library!",
     "type": "one-time",
-    "startDate": "2026-12-03T16:30",
-    "endDate": "2026-12-03T17:30",
-    "venue": "Centreville Regional Library",
-    "address": "14200 St Germain Dr",
-    "city": "Centreville",
-    "coordinates": {
-      "lat": 38.8406,
-      "lng": -77.4289
-    },
-    "activityTypes": [
-      "arts"
-    ],
-    "ageRange": {
-      "min": 5,
-      "max": 12
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17871639",
-    "source": "library",
-    "lastUpdated": "2026-12-03"
-  },
-  {
-    "id": "lib-crafty-club-snowflake-spi-dolley-mad-20261203",
-    "title": "Crafty Club: Snowflake Spiral",
-    "description": "Registration required. resenter: Christina Kerndt Dolley Madison Meeting Room 1, Dolley Madison Meeting Room 2 Dolley Madison Library Do you enjoy crafting? Join us for Crafty Club, a special program for kids who enjoy making things. This month we're making a hanging spiral of snowflakes! This program is intended for children ages 9-13. All supplies provided.",
-    "type": "one-time",
-    "startDate": "2026-12-03T16:30",
-    "endDate": "2026-12-03T17:30",
-    "venue": "Dolley Madison Library",
-    "address": "1244 Oak Ridge Ave",
-    "city": "McLean",
-    "coordinates": {
-      "lat": 38.9339,
-      "lng": -77.1772
-    },
-    "activityTypes": [
-      "arts"
-    ],
-    "ageRange": {
-      "min": 5,
-      "max": 12
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16526205",
-    "source": "library",
-    "lastUpdated": "2026-12-03"
-  },
-  {
-    "id": "introduction-to-astronomy-dec03",
-    "title": "Introduction to Astronomy",
-    "description": "This course provides a general introduction to some fundamentals of…",
-    "type": "one-time",
-    "startDate": "2026-12-03T18:30:00",
-    "endDate": "2026-12-03T20:00:00",
-    "venue": "Turner Farm",
-    "address": "925 Springvale Rd",
+    "startDate": "2026-12-04T10:30",
+    "endDate": "2026-12-04T11:30",
+    "venue": "Great Falls Library",
+    "address": "9830 Georgetown Pike",
     "city": "Great Falls",
     "coordinates": {
-      "lat": 38.9728,
-      "lng": -77.2867
+      "lat": 38.9817,
+      "lng": -77.2881
     },
     "activityTypes": [
-      "science"
+      "science",
+      "music",
+      "physical-play"
     ],
     "ageRange": {
-      "min": 8,
-      "max": 99
+      "min": 0,
+      "max": 2
     },
     "cost": {
-      "amount": 8,
-      "per": "person"
+      "amount": 0,
+      "per": "free"
     },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/introduction-astronomy/120326",
-    "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15491726",
+    "source": "library",
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "family-fun-fridays-dec04",
@@ -1077,7 +900,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/family-fun-fridays/120426",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "lake-accotink-after-dark-lante-dec04",
@@ -1107,7 +930,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/lantern-lore/120426",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "owl-outing-dec05",
@@ -1137,7 +960,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/owl-outing/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "winter-bird-walk-dec05",
@@ -1168,7 +991,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/winter-bird-walk/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "turner-farmhouse-annual-pancak-dec05",
@@ -1198,7 +1021,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/resident-curator-program/turner-farm-open-house/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "drawing-rocks-minerals-and-gem-dec05",
@@ -1229,7 +1052,7 @@
     "exhaustionRating": 2,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/drawing-rocks-minerals-gemstones/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "winter-trees-and-landscapes-sk-dec05",
@@ -1261,7 +1084,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/winter-trees-landscapes-sketch-hike/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "to-build-a-fire-dec05",
@@ -1293,7 +1116,7 @@
     "exhaustionRating": 2,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/to-build-fire/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "children-s-holiday-shopping-dec05",
@@ -1323,7 +1146,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/childrens-holiday-shopping/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "winter-wonderland-dec05",
@@ -1353,7 +1176,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/winter-wonderland/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "cozy-creations-and-winter-well-dec05",
@@ -1383,7 +1206,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/cozy-creations-winter-wellness-workshop/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "warmth-at-walney-dec05",
@@ -1415,7 +1238,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/warmth-walney/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "candy-cane-mini-golf-dec05",
@@ -1445,7 +1268,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/reccenter/oakmont/candy-cane-mini-golf/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "holiday-on-the-farm-dec05",
@@ -1475,7 +1298,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/holiday-farm/120526",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "penguins-and-polar-bears-dec06",
@@ -1505,7 +1328,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/penguins-polar-bears/120626",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "children-s-holiday-shopping-dec06",
@@ -1535,7 +1358,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/childrens-holiday-shopping/120626",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "winter-wonderland-dec06",
@@ -1565,7 +1388,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/winter-wonderland/120626",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "origami-workshop-holiday-tree-dec06",
@@ -1597,7 +1420,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/origami-workshop-holiday-tree/120626",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "making-ice-and-ice-cream-at-wa-dec06",
@@ -1627,7 +1450,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/make-ice-cream-walney/120626",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "naturally-crafted-dec06",
@@ -1657,7 +1480,7 @@
     "exhaustionRating": 2,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/naturally-crafted/120626",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "family-owl-outing-dec06",
@@ -1688,7 +1511,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/family-owl-outing/120626",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "flying-squirrel-campfire-dec06",
@@ -1719,7 +1542,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/flying-squirrel-campfire/120626",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "telescope-observing-for-beginn-dec08",
@@ -1749,7 +1572,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/telescope-observing-beginners/120826",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "wildschool-wednesdays-for-home-dec09",
@@ -1779,7 +1602,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/wildschool-wednesdays-homeschoolers/120926",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "animal-feeding-dec09",
@@ -1809,7 +1632,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/animal-feeding/120926",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "night-sky-tour-at-the-roll-top-dec10",
@@ -1839,7 +1662,7 @@
     "exhaustionRating": 2,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/night-sky-tour/121026",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "holiday-on-the-farm-dec11",
@@ -1869,7 +1692,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/holiday-farm/121126",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "naturalist-s-brew-winter-night-dec11",
@@ -1900,7 +1723,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/naturalist-brew-winter-nights-hot-cocoa/121126",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "family-fun-excellent-evergreen-dec12",
@@ -1931,7 +1754,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/family-fun-excellent-evergreens/121226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "signs-of-the-beaver-sketch-hik-dec12",
@@ -1963,7 +1786,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/signs-beaver-sketch-hike/121226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "santa-s-critters-and-craft-dec12",
@@ -1993,7 +1816,7 @@
     "exhaustionRating": 2,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/santas-critters-craft/121226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "winter-wonderland-dec12",
@@ -2023,7 +1846,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/winter-wonderland/121226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "santa-at-the-mill-dec12",
@@ -2055,7 +1878,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/santa-mill/121226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "holiday-engineering-challenge-dec12",
@@ -2085,7 +1908,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/holiday-engineering-challenge/121226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "caroling-wagon-ride-and-campfi-dec12",
@@ -2115,7 +1938,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/park-news/eclawrence/caroling-wagon-ride-campfire/121226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "swimming-with-santa-dec12",
@@ -2145,7 +1968,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/reccenter/spring-hill/swimming-santa/121226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "holiday-on-the-farm-dec12",
@@ -2175,7 +1998,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/holiday-farm/121226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "astronomy-festival-dec12",
@@ -2205,7 +2028,7 @@
     "exhaustionRating": 2,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/astronomy-festival/121226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "winter-wonderland-dec13",
@@ -2235,7 +2058,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/winter-wonderland/121326",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "santa-at-the-mill-dec13",
@@ -2267,7 +2090,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/santa-mill/121326",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "cocoa-and-crafts-dec13",
@@ -2299,7 +2122,7 @@
     "exhaustionRating": 2,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/cocoa-crafts/121326",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "the-despised-five-meet-winter--dec13",
@@ -2329,7 +2152,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/despised-five/121326",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "animal-pajama-party-dec13",
@@ -2360,7 +2183,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/animal-pajama-party/121326",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "find-your-way-in-the-night-sky-dec14",
@@ -2390,7 +2213,7 @@
     "exhaustionRating": 2,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/find-way-night-sky-star-maps/121426",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "wildschool-wednesdays-for-home-dec16",
@@ -2420,7 +2243,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/wildschool-wednesdays-homeschoolers/121626",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "writing-workshop-frozen-stakes-dec16",
@@ -2450,7 +2273,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/writing-workshop-frozen-stakes/121626",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "night-at-the-nature-center-dec16",
@@ -2480,7 +2303,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/night-nature-center/121626",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "planet-adventure-night-dec17",
@@ -2510,7 +2333,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/planet-adventure-night/121726",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "family-fun-fridays-dec18",
@@ -2541,7 +2364,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/family-fun-fridays/1218226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "holiday-on-the-farm-dec18",
@@ -2571,7 +2394,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/holiday-farm/121826",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "holiday-lantern-tour-dec18",
@@ -2602,7 +2425,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/holiday-lantern-tour/121826",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "colonial-tea-tasting-at-cabell-dec19",
@@ -2632,7 +2455,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/colonial-tea-teasting-cabells-mill/121926",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "winter-wonderland-dec19",
@@ -2662,7 +2485,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/winter-wonderland/121926",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "forgotten-treasure-the-america-dec19",
@@ -2693,7 +2516,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/forgotten-treasure-american-chestnut/121926",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "holiday-greetings-dec19",
@@ -2723,7 +2546,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/holiday-greetings/121926",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "holiday-ice-show-dec19",
@@ -2753,7 +2576,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/reccenter/mount-vernon/holiday-ice-show/121926",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "holiday-on-the-farm-dec19",
@@ -2783,7 +2606,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/holiday-farm/121926",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "holiday-lantern-tour-dec19",
@@ -2814,7 +2637,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/holiday-lantern-tour/121926",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "family-skate-and-dance-holiday-dec19",
@@ -2844,7 +2667,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/reccenter/franconia/family-skate-night-tacky-sweater/121926",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "holiday-wrappings-dec20",
@@ -2874,7 +2697,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/holiday-wrappings/122126",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "winter-wonderland-dec20",
@@ -2904,7 +2727,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/winter-wonderland/122026",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "winter-lakeside-lantern-walk-dec20",
@@ -2934,7 +2757,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/winter-lakeside-lantern-walk/122026",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "sleigh-the-day-with-winter-cam-dec21",
@@ -2964,7 +2787,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/camps/sleigh-day-winter-camps/122126",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "candy-canes-and-cocoa-dec21",
@@ -2994,7 +2817,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/candy-canes-cocoa/122126",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "winter-solstice-evening-walk-dec21",
@@ -3024,7 +2847,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/winter-solstice-evening-walk/122126",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "winter-solstice-campfire-dec21",
@@ -3054,7 +2877,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/winter-solstice-campfire/122126",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "rainbows-haloes-glories-dec21",
@@ -3084,7 +2907,7 @@
     "exhaustionRating": 1,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/rainbows-haloes-glories/122126",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "wild-winter-holiday-break-dec22",
@@ -3115,7 +2938,7 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/wild-winter-holiday-break/122226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "full-moon-nature-hike-and-camp-dec23",
@@ -3146,7 +2969,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/full-moon-nature-hike-campfire/122326",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   {
     "id": "snake-and-turtle-feeding-dec28",
@@ -3176,6 +2999,6 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/snake-turtle-feeding/122826",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   }
 ]

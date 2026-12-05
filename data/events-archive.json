@@ -3004,5 +3004,65 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/flying-squirrel-campfire/010327",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-04"
+  },
+  {
+    "id": "2027-pinecrest-winter-trackman-jan04",
+    "title": "2027 Pinecrest Winter Trackman League",
+    "description": "It's our 3rd Annual Trackman league! Golfers play four, 9-hole rounds at…",
+    "type": "one-time",
+    "startDate": "2026-01-04T07:00:00",
+    "endDate": "2026-01-04T08:30:00",
+    "venue": "Twin Lakes Golf Course",
+    "address": "6201 Union Mill Rd",
+    "city": "Clifton",
+    "coordinates": {
+      "lat": 38.8078,
+      "lng": -77.4311
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/golf/pinecrest/winter-trackman-league/010427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-05"
+  },
+  {
+    "id": "introduction-to-telescopes-jan05",
+    "title": "Introduction to Telescopes",
+    "description": "For those who are new to using a telescope or contemplating…",
+    "type": "one-time",
+    "startDate": "2026-01-05T19:30:00",
+    "endDate": "2026-01-05T21:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/introduction-telescopes/010527",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-05"
   }
 ]

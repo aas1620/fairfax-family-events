@@ -3678,5 +3678,578 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/wildschool-wednesdays-homeschoolers/011327",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-07"
+  },
+  {
+    "id": "nature-storytelling-jan13",
+    "title": "Nature Storytelling",
+    "description": "Explore the parks through books. Hear a story, enjoy nature…",
+    "type": "one-time",
+    "startDate": "2026-01-13T14:30:00",
+    "endDate": "2026-01-13T16:00:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 6
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/nature-storytelling/011327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-move-and-groove-storytime-chantilly--20261209",
+    "title": "Move and Groove Storytime",
+    "description": "Registration required. resenter: Sailaja Vedula Chantilly Meeting Room Chantilly Regional Library Get up and get moving with an energetic and interactive storytime. We will explore old and new favorite children&rsquo;s books through songs, rhymes, storytelling, dance, and creative movement! Ages 24&ndash;35 months. **Please register each child separately. There is no need to register adults who will be attending.",
+    "type": "one-time",
+    "startDate": "2026-12-09T10:15",
+    "endDate": "2026-12-09T10:45",
+    "venue": "Chantilly Regional Library",
+    "address": "4000 Stringfellow Rd",
+    "city": "Chantilly",
+    "coordinates": {
+      "lat": 38.8953,
+      "lng": -77.4311
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15062015",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-baby-storytime-centrevill-20261209",
+    "title": "Baby Storytime",
+    "description": "resenter: Centreville Regional Library Staff Centreville Meeting Room 1, Centreville Meeting Room 2 Centreville Regional Library Join us for Baby Storytime! We will share songs, rhymes, giggles and favorite books while building an early literacy foundation. Diverse representation and themes may be included. Designed for ages newborn - 23 months with a caregiver. No registration. Space is limited. Please arrive early to receive a ticket.",
+    "type": "one-time",
+    "startDate": "2026-12-09T10:30",
+    "endDate": "2026-12-09T11:00",
+    "venue": "Centreville Regional Library",
+    "address": "14200 St Germain Dr",
+    "city": "Centreville",
+    "coordinates": {
+      "lat": 38.8406,
+      "lng": -77.4289
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15538495",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-baby-storytime-burke-cent-20261209",
+    "title": "Baby Storytime",
+    "description": "Burke Centre Meeting Room 116, Burke Centre Meeting Room 117 Burke Centre Library Connect with your baby through songs, lapsit bounces, and stories. Build an early literacy foundation while enjoying time together in your lap, followed by playtime to develop your baby's social skills. Ages birth-18 months with caregiver. UPDATE: Storytime will no longer require registration.",
+    "type": "one-time",
+    "startDate": "2026-12-09T10:30",
+    "endDate": "2026-12-09T11:00",
+    "venue": "Burke Centre Library",
+    "address": "5935 Freds Oak Rd",
+    "city": "Burke",
+    "coordinates": {
+      "lat": 38.7934,
+      "lng": -77.2892
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16421130",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-pop-goes-the-storytime-pohick-reg-20261209",
+    "title": "POP! Goes the Storytime",
+    "description": "Pohick Meeting Room 1, Pohick Meeting Room 2 Pohick Regional Library Join us for songs, stories, and rhymes at this pop-up storytime best suited for ages 0-5 with an adult. Participation is limited. Tickets will be distributed at the information desk starting at 10 AM.",
+    "type": "one-time",
+    "startDate": "2026-12-09T10:30",
+    "endDate": "2026-12-09T11:00",
+    "venue": "Pohick Regional Library",
+    "address": "6450 Sydenstricker Rd",
+    "city": "Burke",
+    "coordinates": {
+      "lat": 38.7511,
+      "lng": -77.2717
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18034055",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-spanish-bilingual-storyti-richard-by-20261209",
+    "title": "Spanish Bilingual Storytime",
+    "description": "Richard Byrd Meeting Room 1, Richard Byrd Meeting Room 2 Richard Byrd Library Bienvenido! Join us for books and songs in both English and Spanish as we learn and have fun together in this bilingual storytime presented in partnership with Fairfax County WIC program. Children ages 0-5 with adult. &iexcl;Bienvenidos! Acomp&aacute;&ntilde;ennos con libros y canciones en ingl&eacute;s y espa&ntilde;ol mientras aprendemos y nos divertimos juntos. Esta sesi&oacute;n de cuentacuentos biling&uuml;e es pr",
+    "type": "one-time",
+    "startDate": "2026-12-09T10:30",
+    "endDate": "2026-12-09T11:15",
+    "venue": "Richard Byrd Library",
+    "address": "7250 Commerce St",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7736,
+      "lng": -77.1806
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17153103",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-storytime-martha-was-20261209",
+    "title": "Storytime",
+    "description": "Registration required. Martha Washington Meeting Room, Martha Washington Meeting Room 104B Martha Washington Library Pre-school Stories, songs, and fun! Please just register the child/s. Age 18 months - 36 months with adult. If you have questions about the appropriate age for a program, its content, or accommodations, please call the branch at 703-768-6700 (option 4).",
+    "type": "one-time",
+    "startDate": "2026-12-09T10:30",
+    "endDate": "2026-12-09T11:15",
+    "venue": "Martha Washington Library",
+    "address": "6614 Fort Hunt Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7342,
+      "lng": -77.0578
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17514765",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-toddler-storytime-playdat-oakton-lib-20261209",
+    "title": "Toddler Storytime & Playdate",
+    "description": "resenter: Anita Toth Oakton Meeting Room 1, Oakton Meeting Room 2 Oakton Library Join us for stories, songs, rhymes, & playtime and make new friends! After storytime, stick around for a toddler playdate where your little ones can explore our toddler toys. For toddlers from 18 months to 3 years of age with caregiver. No registration or tickets required. Doors close when room capacity is reached.",
+    "type": "one-time",
+    "startDate": "2026-12-09T10:30",
+    "endDate": "2026-12-09T11:15",
+    "venue": "Oakton Library",
+    "address": "10304 Lynnhaven Pl",
+    "city": "Oakton",
+    "coordinates": {
+      "lat": 38.8867,
+      "lng": -77.3006
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17322080",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-baby-lap-sit-dolley-mad-20261209",
+    "title": "Baby Lap Sit",
+    "description": "Registration required. resenter: Christina Kerndt Dolley Madison Meeting Room 1, Dolley Madison Meeting Room 2 Dolley Madison Library Join us for rhymes, songs, stories and activities for you and your baby. Build an early literacy foundation while enjoying time together in your lap, with time for adults and babies to play or socialize afterward. Due to the age and short attention span of our audience, we do our best to limit interruptions, so staff will not be able to admit you to the program on",
+    "type": "one-time",
+    "startDate": "2026-12-09T10:30",
+    "endDate": "2026-12-09T11:30",
+    "venue": "Dolley Madison Library",
+    "address": "1244 Oak Ridge Ave",
+    "city": "McLean",
+    "coordinates": {
+      "lat": 38.9339,
+      "lng": -77.1772
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16522809",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-preschool-storytime-john-marsh-20261209",
+    "title": "Preschool Storytime",
+    "description": "Registration required. John Marshall Meeting Room 1, John Marshall Meeting Room 2 John Marshall Library Enjoy stories, songs, and rhymes for ages 3-5 years with Adult. Registration encouraged, walk-ins welcome!",
+    "type": "one-time",
+    "startDate": "2026-12-09T10:30",
+    "endDate": "2026-12-09T11:30",
+    "venue": "John Marshall Library",
+    "address": "6209 Rose Hill Dr",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7683,
+      "lng": -77.1022
+    },
+    "activityTypes": [
+      "educational",
+      "science"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16323984",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-toddler-time-kingstowne-20261209",
+    "title": "Toddler Time",
+    "description": "Registration required. Meeting Room (E103) Kingstowne Regional Library Interactive storytime with books, songs and movement activities for active toddlers. Ages 18-36 months with adult. Registration required.",
+    "type": "one-time",
+    "startDate": "2026-12-09T11:00",
+    "endDate": "2026-12-09T11:30",
+    "venue": "Kingstowne Library",
+    "address": "6500 Landsdowne Centre",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7656,
+      "lng": -77.1336
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17545975",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-little-wiggles-storytime-chantilly--20261209",
+    "title": "Little Wiggles Storytime",
+    "description": "Registration required. resenter: Kyung Yoo Chantilly Meeting Room Chantilly Regional Library Have fun with stories, songs, fingerplays, lap bounces, books and social time for children from birth to 20 months!",
+    "type": "one-time",
+    "startDate": "2026-12-09T11:15",
+    "endDate": "2026-12-09T11:45",
+    "venue": "Chantilly Regional Library",
+    "address": "4000 Stringfellow Rd",
+    "city": "Chantilly",
+    "coordinates": {
+      "lat": 38.8953,
+      "lng": -77.4311
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17290075",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "wildschool-wednesdays-for-home-dec09",
+    "title": "Wildschool Wednesdays for Homeschoolers",
+    "description": "A weekly homeschool drop-in for kids. Each Wednesday afternoon…",
+    "type": "one-time",
+    "startDate": "2026-12-09T13:00:00",
+    "endDate": "2026-12-09T14:30:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 12
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/wildschool-wednesdays-homeschoolers/120926",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-story-craft-and-play-chantilly--20261209",
+    "title": "Story, Craft and Play",
+    "description": "Registration required. resenter: Kyung Yoo Chantilly Meeting Room Chantilly Regional Library Join us for stories, crafts, and some silly songs! Craft activities give children a chance to interact with other children and caregivers while developing creativity, fine motor skills, and confidence. This program is designed for children ages 3&ndash;5. Space is limited, so please register in advance.",
+    "type": "one-time",
+    "startDate": "2026-12-09T13:30",
+    "endDate": "2026-12-09T14:30",
+    "venue": "Chantilly Regional Library",
+    "address": "4000 Stringfellow Rd",
+    "city": "Chantilly",
+    "coordinates": {
+      "lat": 38.8953,
+      "lng": -77.4311
+    },
+    "activityTypes": [
+      "educational",
+      "arts"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15023379",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-baby-rhyme-time-reston-reg-20261209",
+    "title": "Baby Rhyme Time",
+    "description": "Reston Meeting Room 1 Reston Regional Library Come join Reston Youth Services staff for an afternoon of stories, rhymes, songs, and fun! Ages 0-18 months with an adult.",
+    "type": "one-time",
+    "startDate": "2026-12-09T14:00",
+    "endDate": "2026-12-09T14:30",
+    "venue": "Reston Regional Library",
+    "address": "11925 Bowman Towne Dr",
+    "city": "Reston",
+    "coordinates": {
+      "lat": 38.9592,
+      "lng": -77.3522
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15381943",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-baby-storytime-sherwood-r-20261209",
+    "title": "Baby Storytime",
+    "description": "Registration required. resenter: Maianh Nguyen Sherwood Meeting Room Sherwood Regional Library Welcome to our afternoon Baby Storytime for babies with caregivers! Build community through stories, music, and playtime. For ages 0-18 months with caregiver. Registration is preferred. Please register only the child aged 0-18 months and include their age (months) on the registration form.",
+    "type": "one-time",
+    "startDate": "2026-12-09T15:00",
+    "endDate": "2026-12-09T15:30",
+    "venue": "Sherwood Regional Library",
+    "address": "2501 Sherwood Hall Ln",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7483,
+      "lng": -77.0736
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16535641",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-lego-construction-zone-centrevill-20261209",
+    "title": "LEGO Construction Zone",
+    "description": "Centreville Meeting Room 1, Centreville Meeting Room 2 Centreville Regional Library Calling all brick-building enthusiasts! We provide the LEGO - you provide the creativity! What will you decide to build? This program is intended for children in grades 1-6. No registration required.",
+    "type": "one-time",
+    "startDate": "2026-12-09T16:30",
+    "endDate": "2026-12-09T17:30",
+    "venue": "Centreville Regional Library",
+    "address": "14200 St Germain Dr",
+    "city": "Centreville",
+    "coordinates": {
+      "lat": 38.8406,
+      "lng": -77.4289
+    },
+    "activityTypes": [
+      "science",
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17227356",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "lib-cozy-winter-craft-make-a--chantilly--20261209",
+    "title": "Cozy Winter Craft: Make a Beanie",
+    "description": "Registration required. resenter: Bermet Sackett Chantilly Conference Room Chantilly Regional Library Ready for a creative adventure? Weave a plush hat to stay warm in winter months. Transform a recycled piece of cardboard into a weaving loom and use chunk yarn to create a cozy winter accessory. For students in Grades 4 to 6. Space is limited. Please only register age-appropriate students.",
+    "type": "one-time",
+    "startDate": "2026-12-09T16:30",
+    "endDate": "2026-12-09T18:00",
+    "venue": "Chantilly Regional Library",
+    "address": "4000 Stringfellow Rd",
+    "city": "Chantilly",
+    "coordinates": {
+      "lat": 38.8953,
+      "lng": -77.4311
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17790983",
+    "source": "library",
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "animal-feeding-dec09",
+    "title": "Animal Feeding",
+    "description": "It's dinner time at the nature center and worms and insects are on…",
+    "type": "one-time",
+    "startDate": "2026-12-09T16:30:00",
+    "endDate": "2026-12-09T18:00:00",
+    "venue": "Hidden Pond Nature Center",
+    "address": "8511 Greeley Blvd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7867,
+      "lng": -77.2267
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/animal-feeding/120926",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-10"
   }
 ]

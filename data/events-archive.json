@@ -4251,5 +4251,455 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/animal-feeding/120926",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": "night-at-the-nature-center-jan13",
+    "title": "Night at the Nature Center",
+    "description": "Step into the park after dark and discover what comes alive when the…",
+    "type": "one-time",
+    "startDate": "2026-01-13T17:00:00",
+    "endDate": "2026-01-13T18:30:00",
+    "venue": "Hidden Pond Nature Center",
+    "address": "8511 Greeley Blvd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7867,
+      "lng": -77.2267
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/night-nature-center/011327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "introduction-to-astronomy-jan14",
+    "title": "Introduction to Astronomy",
+    "description": "This course provides a general introduction to some fundamentals of…",
+    "type": "one-time",
+    "startDate": "2026-01-14T18:30:00",
+    "endDate": "2026-01-14T20:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "science"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/introduction-telescopes/011427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-goostavo-wants-to-know-centrevill-20261210",
+    "title": "Goostavo Wants to Know!",
+    "description": "ll Day Event Centreville Regional Library Stop by the information desk to see what everyone's favorite library goose is asking today! Answer the \"would you rather\" style poll and see which option will get the most votes. Goostavo is an inquisitive fellow, so he'll be asking a new question every couple of weeks. Make sure you stop by the information desk whenever you're in the library to see if he's asking a new question and check out his fabulous new outfit!",
+    "type": "one-time",
+    "startDate": "2026-12-10T00:00",
+    "endDate": "2026-12-10T23:59",
+    "venue": "Centreville Regional Library",
+    "address": "14200 St Germain Dr",
+    "city": "Centreville",
+    "coordinates": {
+      "lat": 38.8406,
+      "lng": -77.4289
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18213339",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-baby-me-storytime-richard-by-20261210",
+    "title": "Baby & Me Storytime",
+    "description": "Richard Byrd Meeting Room 1, Richard Byrd Meeting Room 2 Richard Byrd Library Join us for songs, stories, rhymes, and activities for you and your baby ages birth to 17 months. Build an early literacy foundation while enjoying time together in the library. No registration required.",
+    "type": "one-time",
+    "startDate": "2026-12-10T10:30",
+    "endDate": "2026-12-10T11:00",
+    "venue": "Richard Byrd Library",
+    "address": "7250 Commerce St",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7736,
+      "lng": -77.1806
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17119716",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-baby-lapsit-storytime-thomas-jef-20261210",
+    "title": "Baby Lapsit Storytime",
+    "description": "Thomas Jefferson Meeting Room 1, Thomas Jefferson Meeting Room 2 Thomas Jefferson Library Bond with your baby through songs, movement, and storytelling! Baby Lapsit Storytime is designed for the youngest learners - bounce along to fun songs, stories, and fingerplays all while building an early literacy foundation. Tickets will be available on a first-come-first-served basis beginning at 10:15 AM. Ages 0-18 months with adult.",
+    "type": "one-time",
+    "startDate": "2026-12-10T10:30",
+    "endDate": "2026-12-10T11:00",
+    "venue": "Thomas Jefferson Library",
+    "address": "7415 Arlington Blvd",
+    "city": "Falls Church",
+    "coordinates": {
+      "lat": 38.8658,
+      "lng": -77.1911
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17135650",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-baby-rhyme-time-martha-was-20261210",
+    "title": "Baby Rhyme Time",
+    "description": "Registration required. Martha Washington Meeting Room Martha Washington Library This lapsit story and song time is for the youngest patrons and their caregivers. Age birth - 17 months with adult. Please register children only. If you have questions about the appropriate age for a program, its content, or accommodations, please call the branch at 703-768-6700 (option 4).",
+    "type": "one-time",
+    "startDate": "2026-12-10T10:30",
+    "endDate": "2026-12-10T11:00",
+    "venue": "Martha Washington Library",
+    "address": "6614 Fort Hunt Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7342,
+      "lng": -77.0578
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17701631",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-preschool-storytime-sherwood-r-20261210",
+    "title": "Preschool Storytime",
+    "description": "Registration required. resenter: Natalie Sherwood Meeting Room Sherwood Regional Library Join us for stories, songs, movement, and early literacy fun for preschoolers! For ages 3-5 with caregiver. Registration is required. Siblings are welcome, but please register only the child aged 3-5 years.",
+    "type": "one-time",
+    "startDate": "2026-12-10T10:30",
+    "endDate": "2026-12-10T11:00",
+    "venue": "Sherwood Regional Library",
+    "address": "2501 Sherwood Hall Ln",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7483,
+      "lng": -77.0736
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15692797",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-toddlin-time-at-tysons-tysons-pim-20261210",
+    "title": "Toddlin' Time at Tysons",
+    "description": "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2 Tysons-Pimmit Regional Library Join us for stories and songs as your child moves and grooves with other toddlers. Build an early literacy foundation while enjoying time together in your lap. Meets in person at Tysons Pimmit Library. Space limited to 35 toddlers with one caregiver each. No registration. Entrance tickets are provided first come, first served at the Information Desk 30 minutes before the program begins. For toddlers ages 1.",
+    "type": "one-time",
+    "startDate": "2026-12-10T10:30",
+    "endDate": "2026-12-10T11:00",
+    "venue": "Tysons-Pimmit Regional Library",
+    "address": "7584 Leesburg Pike",
+    "city": "Falls Church",
+    "coordinates": {
+      "lat": 38.9044,
+      "lng": -77.2069
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17124941",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-bilingual-spanish-english-city-of-fa-20261210",
+    "title": "Bilingual (Spanish-English) Storytime",
+    "description": "resenter: City of Fairfax Regional Library Staff City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library Hola amigos! Hi Friends! Do you enjoy singing and dancing to silly songs and listening to stories in Spanish and English? Ages 0 &ndash; 5 &iquest;Te encantas cantar y bailar con canciones divertidas y escuchar cuentos en espa&ntilde;ol e ingl&eacute;s? Edades 0 - 5 Registration No registration No es necesario registrarse.",
+    "type": "one-time",
+    "startDate": "2026-12-10T10:30",
+    "endDate": "2026-12-10T11:15",
+    "venue": "City of Fairfax Regional Library",
+    "address": "10360 North St",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16683696",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-toddlers-twos-storytime-a-herndon-fo-20261210",
+    "title": "Toddlers & Twos Storytime at Herndon Library",
+    "description": "Herndon Fortnightly Meeting Room Herndon Fortnightly Library Enjoy an early literacy storytime geared towards toddlers, with stories, songs and fingerplays. Ages 18-36 months with adult. No registration. Space is limited. Please arrive early. Late arrivals are not guaranteed admission. --- Tips for a Successful Storytime Sit, sing, & listen to stories together. The more you participate in storytime, the more children will participate, enjoy, and learn from storytime. Please be timely. Storytimes",
+    "type": "one-time",
+    "startDate": "2026-12-10T10:30",
+    "endDate": "2026-12-10T11:30",
+    "venue": "Herndon Fortnightly Library",
+    "address": "768 Center St",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9697,
+      "lng": -77.3856
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17155775",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-tots-and-tales-ages-18-mo-great-fall-20261210",
+    "title": "Tots and Tales (ages 18 months - 3 years)",
+    "description": "Registration required. resenter: Sanjana Raghavan Great Falls Meeting Room Great Falls Library Enjoy stories, songs and rhymes for the first 30 minutes and then socialize for the last 30 minutes. Ages 18 months - 3 years old with adult. Registration encouraged, but not required. Cosponsored by the Friends of the Great Falls Library!",
+    "type": "one-time",
+    "startDate": "2026-12-10T10:30",
+    "endDate": "2026-12-10T11:30",
+    "venue": "Great Falls Library",
+    "address": "9830 Georgetown Pike",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9817,
+      "lng": -77.2881
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15491663",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-preschool-storytime-kingstowne-20261210",
+    "title": "Preschool Storytime",
+    "description": "Registration required. Meeting Room (E103) Kingstowne Regional Library Early literacy storytime with books, songs and other activities to encourage school readiness. Ages 3-5 with adult. Registration required",
+    "type": "one-time",
+    "startDate": "2026-12-10T11:00",
+    "endDate": "2026-12-10T11:45",
+    "venue": "Kingstowne Library",
+    "address": "6500 Landsdowne Centre",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7656,
+      "lng": -77.1336
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17545986",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-chess-club-kings-park-20261210",
+    "title": "Chess Club",
+    "description": "resenter: YS Staff Kings Park Meeting Room Kings Park Library Are you a seasoned chess player? Is this your first time playing? No matter your experience level, come play chess with us! Simply drop in, no registration needed. Ages 7-13 with adult.",
+    "type": "one-time",
+    "startDate": "2026-12-10T16:30",
+    "endDate": "2026-12-10T17:30",
+    "venue": "Kings Park Library",
+    "address": "9000 Burke Lake Rd",
+    "city": "Burke",
+    "coordinates": {
+      "lat": 38.8061,
+      "lng": -77.2803
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16488491",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "lib-lego-club-pohick-reg-20261210",
+    "title": "LEGO Club",
+    "description": "Pohick Meeting Room 1, Pohick Meeting Room 2 Pohick Regional Library Calling all LEGO lovers! Create & build your own LEGO masterpieces. Ages 6-12. No Registration required.",
+    "type": "one-time",
+    "startDate": "2026-12-10T16:30",
+    "endDate": "2026-12-10T17:30",
+    "venue": "Pohick Regional Library",
+    "address": "6450 Sydenstricker Rd",
+    "city": "Burke",
+    "coordinates": {
+      "lat": 38.7511,
+      "lng": -77.2717
+    },
+    "activityTypes": [
+      "science"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17219895",
+    "source": "library",
+    "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "night-sky-tour-at-the-roll-top-dec10",
+    "title": "Night Sky Tour at the Roll-Top Observatory",
+    "description": "Take a tour of planets, constellations, stars, nebulas and galaxies…",
+    "type": "one-time",
+    "startDate": "2026-12-10T18:30:00",
+    "endDate": "2026-12-10T20:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "science"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/night-sky-tour/121026",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-11"
   }
 ]

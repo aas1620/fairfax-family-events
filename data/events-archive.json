@@ -4701,5 +4701,553 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/night-sky-tour/121026",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-11"
+  },
+  {
+    "id": "campfire-fridays-jan15",
+    "title": "Campfire Fridays",
+    "description": "Join us for an evening campfire the whole family can enjoy. Explore…",
+    "type": "one-time",
+    "startDate": "2026-01-15T18:00:00",
+    "endDate": "2026-01-15T19:30:00",
+    "venue": "Hidden Pond Nature Center",
+    "address": "8511 Greeley Blvd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7867,
+      "lng": -77.2267
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/campfire-fridays/011527",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "winter-bird-walk-jan16",
+    "title": "Winter Bird Walk",
+    "description": "Take a hike through the woods with a naturalist to listen and look…",
+    "type": "one-time",
+    "startDate": "2026-01-16T09:00:00",
+    "endDate": "2026-01-16T10:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/winter-bird-walk/011627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-playdate-cafe-thomas-jef-20261211",
+    "title": "Playdate Cafe",
+    "description": "Thomas Jefferson Meeting Room 1, Thomas Jefferson Meeting Room 2 Thomas Jefferson Library Playdate cafe is our regular weekly time for kids and adults to enjoy free-play and socialize in an informal setting - blocks, cars, puppets, music, and more. Ages 0-5 with caregiver. No registration required.",
+    "type": "one-time",
+    "startDate": "2026-12-11T10:00",
+    "endDate": "2026-12-11T11:00",
+    "venue": "Thomas Jefferson Library",
+    "address": "7415 Arlington Blvd",
+    "city": "Falls Church",
+    "coordinates": {
+      "lat": 38.8658,
+      "lng": -77.1911
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17135722",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-my-gym-fitness-storytime-oakton-lib-20261211",
+    "title": "My Gym Fitness Storytime",
+    "description": "resenter: Talia Carter Oakton Meeting Room 1, Oakton Meeting Room 2 Oakton Library Oakton Library is hosting two fun 30 minute interactive caregiver and me classes for our library families. Join us each month at 10:10 or 10:40 for singing, dancing, gymnastics and lots of fun! Ages 2-5 with caregiver. Limited to 20 seats. Get tickets at the information desk on the day of the program, 30 minutes before the program.",
+    "type": "one-time",
+    "startDate": "2026-12-11T10:10",
+    "endDate": "2026-12-11T10:40",
+    "venue": "Oakton Library",
+    "address": "10304 Lynnhaven Pl",
+    "city": "Oakton",
+    "coordinates": {
+      "lat": 38.8867,
+      "lng": -77.3006
+    },
+    "activityTypes": [
+      "educational",
+      "music"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16266328",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-library-playdate-burke-cent-20261211",
+    "title": "Library Playdate",
+    "description": "Burke Centre Meeting Room 116, Burke Centre Meeting Room 117 Burke Centre Library A variety of toys and books will be spread out for you and your little one to enjoy. Enrich your child through play and socializing, and enjoy socializing with other parents and caregivers in a welcoming environment. Ages 0-5.",
+    "type": "one-time",
+    "startDate": "2026-12-11T10:30",
+    "endDate": "2026-12-11T11:00",
+    "venue": "Burke Centre Library",
+    "address": "5935 Freds Oak Rd",
+    "city": "Burke",
+    "coordinates": {
+      "lat": 38.7934,
+      "lng": -77.2892
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16700206",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-preschool-storytime-reston-reg-20261211",
+    "title": "Preschool Storytime",
+    "description": "Registration required. Reston Meeting Room 2 Reston Regional Library Enjoy books, songs, rhymes and movement activities while building language and pre-literacy skills. Ages 3-5 with adult. Registration required.",
+    "type": "one-time",
+    "startDate": "2026-12-11T10:30",
+    "endDate": "2026-12-11T11:00",
+    "venue": "Reston Regional Library",
+    "address": "11925 Bowman Towne Dr",
+    "city": "Reston",
+    "coordinates": {
+      "lat": 38.9592,
+      "lng": -77.3522
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17780068",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-little-sprout-yoga-city-of-fa-20261211",
+    "title": "Little Sprout Yoga",
+    "description": "Registration required. City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library A yoga class for babies! Bring a mat or towel and join the fun with stories, songs, and yoga. Program facilitated by Feels Like OM Family Yoga. Co-sponsored by the Friends of the City of Fairfax Regional Library. Registration Please register. Age 0-24 months with adult. Please note late arrivals will not be admitted more than 10 minutes into class.",
+    "type": "one-time",
+    "startDate": "2026-12-11T10:30",
+    "endDate": "2026-12-11T11:15",
+    "venue": "City of Fairfax Regional Library",
+    "address": "10360 North St",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "educational",
+      "music"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16600657",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-library-playdate-at-hernd-herndon-fo-20261211",
+    "title": "Library Playdate at Herndon Library",
+    "description": "Herndon Fortnightly Meeting Room Herndon Fortnightly Library Children from 0-5 can come to play with toys and meet new friends. Caregivers will have an opportunity to socialize as well. A caregiver must accompany the child.",
+    "type": "one-time",
+    "startDate": "2026-12-11T10:30",
+    "endDate": "2026-12-11T11:30",
+    "venue": "Herndon Fortnightly Library",
+    "address": "768 Center St",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9697,
+      "lng": -77.3856
+    },
+    "activityTypes": [
+      "music"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17696318",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-playdate-cafe-martha-was-20261211",
+    "title": "Playdate Cafe",
+    "description": "Martha Washington Meeting Room, Martha Washington Meeting Room 104B Martha Washington Library Come and chat with other caregivers while the kids play together. If you have questions about the appropriate age for a program, its content, or accommodations, please call the branch at 703-768-6700 (option 4).",
+    "type": "one-time",
+    "startDate": "2026-12-11T10:30",
+    "endDate": "2026-12-11T11:30",
+    "venue": "Martha Washington Library",
+    "address": "6614 Fort Hunt Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7342,
+      "lng": -77.0578
+    },
+    "activityTypes": [
+      "educational",
+      "music"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17672464",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-playdate-cafe-ages-0-6-great-fall-20261211",
+    "title": "Playdate Cafe (ages 0-6)",
+    "description": "Registration required. resenter: Jennifer Schrott-Crisman Great Falls Meeting Room Great Falls Library Enjoy free-play and socializing in a casual setting. Light refreshments provided. Ages 0 - 6 with adult. Registration encouraged, but not required. Cosponsored by the Friends of the Great Falls Library!",
+    "type": "one-time",
+    "startDate": "2026-12-11T10:30",
+    "endDate": "2026-12-11T11:30",
+    "venue": "Great Falls Library",
+    "address": "9830 Georgetown Pike",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9817,
+      "lng": -77.2881
+    },
+    "activityTypes": [
+      "science",
+      "music",
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15491727",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-fun-twos-and-threes-story-chantilly--20261211",
+    "title": "Fun Twos and Threes Storytime",
+    "description": "Registration required. resenter: Kyung Yoo Chantilly Meeting Room Chantilly Regional Library Ages 24 to 35 months and their caregivers are invited to join us for a Storytime geared especially for them! Participants will hear stories, sing songs, learn rhymes, do movement activities, and possibly get the chance to use scarves and instruments, while building literacy and social skills. **Please register each child separately. There is no need to register adults who will be attending.",
+    "type": "one-time",
+    "startDate": "2026-12-11T11:15",
+    "endDate": "2026-12-11T11:45",
+    "venue": "Chantilly Regional Library",
+    "address": "4000 Stringfellow Rd",
+    "city": "Chantilly",
+    "coordinates": {
+      "lat": 38.8953,
+      "lng": -77.4311
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15023038",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-story-time-yoga-city-of-fa-20261211",
+    "title": "Story Time Yoga",
+    "description": "Registration required. resenter: Erin Cashin City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library Stories, Songs, and Yoga! Join the fun with stories, songs, and yoga. In person! Bring a mat or beach towel. Program facilitated by Feels Like OM Family Yoga. Program co-sponsored by the Friends of the City of Fairfax Regional Library - thank you! Registration Please register. Age 0-6 years with adult. One Yoga registration is allowed per day. Please ",
+    "type": "one-time",
+    "startDate": "2026-12-11T11:30",
+    "endDate": "2026-12-11T12:15",
+    "venue": "City of Fairfax Regional Library",
+    "address": "10360 North St",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16600983",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-santa-claus-comes-to-king-kingstowne-20261211",
+    "title": "Santa Claus Comes to Kingstowne!",
+    "description": "Registration required. Meeting Room (E103) Kingstowne Regional Library Join us at Kingstowne Regional Library as we welcome Santa for a magical time of visiting and taking pictures with the jolly man himself, as well as some festive activities! For children, birth to 5 years old. Please only register one name for your whole family for this event.",
+    "type": "one-time",
+    "startDate": "2026-12-11T15:00",
+    "endDate": "2026-12-11T17:00",
+    "venue": "Kingstowne Library",
+    "address": "6500 Landsdowne Centre",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7656,
+      "lng": -77.1336
+    },
+    "activityTypes": [
+      "educational",
+      "arts"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17094483",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-open-play-chess-for-kids-tysons-pim-20261211",
+    "title": "OPEN PLAY - Chess for Kids",
+    "description": "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2 Tysons-Pimmit Regional Library This will be an open play opportunity for children to practice their chess game with peers. All levels welcome. No chess instruction will be offered during this session. Children ages 10 and under should be accompanied by a parent; children who are 11-12 may attend with a parent present in the library building. The recommended age is 6-12.",
+    "type": "one-time",
+    "startDate": "2026-12-11T16:30",
+    "endDate": "2026-12-11T17:30",
+    "venue": "Tysons-Pimmit Regional Library",
+    "address": "7584 Leesburg Pike",
+    "city": "Falls Church",
+    "coordinates": {
+      "lat": 38.9044,
+      "lng": -77.2069
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18066776",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-passport-to-fun-chantilly--20261211",
+    "title": "Passport to Fun",
+    "description": "Registration required. Chantilly Meeting Room Chantilly Regional Library Travel the world exploring different languages and cultures through crafts and games with the Chantilly High School French Honor Society. For students in grades K-4.",
+    "type": "one-time",
+    "startDate": "2026-12-11T16:30",
+    "endDate": "2026-12-11T17:30",
+    "venue": "Chantilly Regional Library",
+    "address": "4000 Stringfellow Rd",
+    "city": "Chantilly",
+    "coordinates": {
+      "lat": 38.8953,
+      "lng": -77.4311
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17105351",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "lib-the-chess-group-dolley-mad-20261211",
+    "title": "The Chess Group",
+    "description": "Dolley Madison Meeting Room 1, Dolley Madison Meeting Room 2 Dolley Madison Library A chess group for beginner and intermediate players. Learn to play chess, then pair off to put your skills to work. All Ages Beginner/Intermediate",
+    "type": "one-time",
+    "startDate": "2026-12-11T16:30",
+    "endDate": "2026-12-11T17:30",
+    "venue": "Dolley Madison Library",
+    "address": "1244 Oak Ridge Ave",
+    "city": "McLean",
+    "coordinates": {
+      "lat": 38.9339,
+      "lng": -77.1772
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16884209",
+    "source": "library",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "holiday-on-the-farm-dec11",
+    "title": "Holiday on the Farm",
+    "description": "Make holiday memories at Frying Pan Farm Park with lights, rides, Santa and…",
+    "type": "one-time",
+    "startDate": "2026-12-11T16:30:00",
+    "endDate": "2026-12-11T18:00:00",
+    "venue": "Frying Pan Farm Park",
+    "address": "2709 West Ox Rd",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9289,
+      "lng": -77.3506
+    },
+    "activityTypes": [
+      "seasonal"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/holiday-farm/121126",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-12"
+  },
+  {
+    "id": "naturalist-s-brew-winter-night-dec11",
+    "title": "Naturalist's Brew - Winter Nights and Hot Cocoa",
+    "description": "An adults-only nature night by lantern light. Sip hot cocoa, listen…",
+    "type": "one-time",
+    "startDate": "2026-12-11T18:30:00",
+    "endDate": "2026-12-11T20:00:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 18,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/naturalist-brew-winter-nights-hot-cocoa/121126",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-12"
   }
 ]

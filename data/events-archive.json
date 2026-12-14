@@ -6307,5 +6307,585 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/astronomy-festival/121226",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-13"
+  },
+  {
+    "id": "astronomy-festival-jan16",
+    "title": "Astronomy Festival",
+    "description": "Look to the winter sky at Turner Farm Park with astronomy programs…",
+    "type": "one-time",
+    "startDate": "2026-01-16T17:00:00",
+    "endDate": "2026-01-16T18:30:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "science"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/astronomy-festival/011627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "all-about-owls-campfire-jan16",
+    "title": "All About Owls Campfire",
+    "description": "Barred owls inhabit our stream valley parks. Learn to identify these…",
+    "type": "one-time",
+    "startDate": "2026-01-16T18:30:00",
+    "endDate": "2026-01-16T20:00:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "nature",
+      "adventure",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/all-about-owls-campfire/011627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "triassic-park-jan17",
+    "title": "Triassic Park",
+    "description": "Travel back in time to the triassic period during this season's…",
+    "type": "one-time",
+    "startDate": "2026-01-17T10:00:00",
+    "endDate": "2026-01-17T11:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 12,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/triassic-park/011727",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "barking-up-the-right-tree-jan17",
+    "title": "Barking up the Right Tree",
+    "description": "See the forest with new eyes by taking a winter walk with a…",
+    "type": "one-time",
+    "startDate": "2026-01-17T13:00:00",
+    "endDate": "2026-01-17T14:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 9,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/barking-up-right-tree/011727",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "winter-survival-101-fire-shelt-jan17",
+    "title": "Winter Survival 101 - Fire, Shelter and Signals",
+    "description": "Learn to build a fire without matches, construct a debris shelter,…",
+    "type": "one-time",
+    "startDate": "2026-01-17T13:00:00",
+    "endDate": "2026-01-17T14:30:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 10,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/winter-survival-fire-shelter-signals/011627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "animal-olympics-how-wildlife-b-jan18",
+    "title": "Animal Olympics - How Wildlife Beats the Cold",
+    "description": "Race like a fox, hibernate like a bear, hunt like an owl and store…",
+    "type": "one-time",
+    "startDate": "2026-01-18T10:00:00",
+    "endDate": "2026-01-18T11:30:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/animal-olympics/011827",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "looking-at-the-moon-jan18",
+    "title": "Looking at the Moon",
+    "description": "This program covers basic information about the Earth's natural…",
+    "type": "one-time",
+    "startDate": "2026-01-18T19:00:00",
+    "endDate": "2026-01-18T20:30:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/looking-at-moon/011827",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "join-our-team-lifeguard-open-h-jan20",
+    "title": "Join Our Team: Lifeguard Open Hire Event",
+    "description": "Location:All Nine FCPA Rec Centers! Audrey Moore Rec Center Cub Run Rec…",
+    "type": "one-time",
+    "startDate": "2026-01-20T17:30:00",
+    "endDate": "2026-01-20T19:00:00",
+    "venue": "Reccenter",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/reccenter/lifeguard-open-hire/012027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "beginning-soap-carving-jan20",
+    "title": "Beginning Soap Carving",
+    "description": "Northern Virginia Carvers present beginning soap carving. Enjoy an…",
+    "type": "one-time",
+    "startDate": "2026-01-20T18:30:00",
+    "endDate": "2026-01-20T20:00:00",
+    "venue": "Colvin Run Mill",
+    "address": "10017 Colvin Run Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9378,
+      "lng": -77.2442
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/beginning-soap-carving/012027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "poetry-workshop-winter-reflect-jan21",
+    "title": "Poetry Workshop - Winter Reflections",
+    "description": "Celebrate and reflect on the quiet beauty of winter through poetry.…",
+    "type": "one-time",
+    "startDate": "2026-01-21T13:30:00",
+    "endDate": "2026-01-21T15:00:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 16,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/poetry-workshop-winter-reflections/012127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "lib-sensory-storytime-kingstowne-20261213",
+    "title": "Sensory Storytime",
+    "description": "Registration required. Meeting Room (E103) Kingstowne Regional Library Come to the library for a sensory-friendly storytime and playtime experience. Recommended for ages 2-8 (but all ages and abilities welcome).",
+    "type": "one-time",
+    "startDate": "2026-12-13T11:00",
+    "endDate": "2026-12-13T12:00",
+    "venue": "Kingstowne Library",
+    "address": "6500 Landsdowne Centre",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7656,
+      "lng": -77.1336
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17579395",
+    "source": "library",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "winter-wonderland-dec13",
+    "title": "Winter Wonderland",
+    "description": "Celebrate the season with a full day of holiday fun at Burke Lake Park.Ride the…",
+    "type": "one-time",
+    "startDate": "2026-12-13T11:00:00",
+    "endDate": "2026-12-13T12:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "seasonal"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/winter-wonderland/121326",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "santa-at-the-mill-dec13",
+    "title": "Santa at the Mill",
+    "description": "Visit Santa and enjoy holiday crafts, festive music, hot cocoa, marshmallow…",
+    "type": "one-time",
+    "startDate": "2026-12-13T12:30:00",
+    "endDate": "2026-12-13T14:00:00",
+    "venue": "Colvin Run Mill",
+    "address": "10017 Colvin Run Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9378,
+      "lng": -77.2442
+    },
+    "activityTypes": [
+      "arts",
+      "music",
+      "seasonal"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/santa-mill/121326",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "lib-tween-graphic-novel-book--pohick-reg-20261213",
+    "title": "Tween Graphic Novel Book Club",
+    "description": "Registration required. Pohick Meeting Room 1 Pohick Regional Library Do you love graphic novels? Join our tween book club where we will compare and contrast two graphic novels at every meeting followed by a craft. Stop by the information desk to pick up a copy of this month's book. Ages 9-12. Registration required. September 27 Housecat troubles by Mason Dickerson Wizkit: an adventure overdue by Tanya J. Scott October 25 The Weirn books, 1. Be wary of the silent woods by Svetlana Chmakova Deepwa",
+    "type": "one-time",
+    "startDate": "2026-12-13T13:00",
+    "endDate": "2026-12-13T14:00",
+    "venue": "Pohick Regional Library",
+    "address": "6450 Sydenstricker Rd",
+    "city": "Burke",
+    "coordinates": {
+      "lat": 38.7511,
+      "lng": -77.2717
+    },
+    "activityTypes": [
+      "educational",
+      "arts"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17359740",
+    "source": "library",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "cocoa-and-crafts-dec13",
+    "title": "Cocoa and Crafts",
+    "description": "Celebrate National Cocoa Day by learning the history of chocolate in…",
+    "type": "one-time",
+    "startDate": "2026-12-13T13:00:00",
+    "endDate": "2026-12-13T14:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "history",
+      "arts",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/cocoa-crafts/121326",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "lib-pok-mon-card-trade-reston-reg-20261213",
+    "title": "Pokémon Card Trade",
+    "description": "resenter: Staff Reston Meeting Room 1 , Reston Meeting Room 2 Reston Regional Library Bring your Pok&eacute;mon cards to meet, compete, and trade with other collectors your age! Trivia, prizes, coloring, and more! Ages 7-11. PARENTS/GUARDIANS: Individual card trades will not be monitored. Please do not allow your child to bring cards that you are not comfortable with them trading. Thank you.",
+    "type": "one-time",
+    "startDate": "2026-12-13T14:00",
+    "endDate": "2026-12-13T15:00",
+    "venue": "Reston Regional Library",
+    "address": "11925 Bowman Towne Dr",
+    "city": "Reston",
+    "coordinates": {
+      "lat": 38.9592,
+      "lng": -77.3522
+    },
+    "activityTypes": [
+      "arts",
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15467987",
+    "source": "library",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "the-despised-five-meet-winter--dec13",
+    "title": "The Despised Five - Meet Winter's Misunderstood",
+    "description": "Bats, snakes, spiders, opossums, vultures—winter's least-loved…",
+    "type": "one-time",
+    "startDate": "2026-12-13T14:00:00",
+    "endDate": "2026-12-13T15:30:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/despised-five/121326",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "lib-tween-craft-we-love-squis-city-of-fa-20261213",
+    "title": "Tween Craft: We Love Squishies!",
+    "description": "Registration required. City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library We will be making two kinds of squishy things - one will be a stress ball made with water beads (the squish factor) and the other will be a squishy creature of your own design! You may choose to give them as gifts or keep them for yourself! For ages 10 to 14 Registration Please register each person of the appropriate age (10-14 years). Space is limited for this event.",
+    "type": "one-time",
+    "startDate": "2026-12-13T14:30",
+    "endDate": "2026-12-13T15:30",
+    "venue": "City of Fairfax Regional Library",
+    "address": "10360 North St",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17349208",
+    "source": "library",
+    "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "animal-pajama-party-dec13",
+    "title": "Animal Pajama Party",
+    "description": "Put on your pajamas and come to the nature center to hear bedtime…",
+    "type": "one-time",
+    "startDate": "2026-12-13T18:30:00",
+    "endDate": "2026-12-13T20:00:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "nature",
+      "arts"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 7
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/animal-pajama-party/121326",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-14"
   }
 ]

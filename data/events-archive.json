@@ -6887,5 +6887,278 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/animal-pajama-party/121326",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-14"
+  },
+  {
+    "id": "night-sky-tour-at-the-roll-top-jan21",
+    "title": "Night Sky Tour at the Roll-Top Observatory",
+    "description": "Take a tour of planets, constellations, stars, nebulas and galaxies…",
+    "type": "one-time",
+    "startDate": "2026-01-21T18:30:00",
+    "endDate": "2026-01-21T20:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "science"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/night-sky-tour/012127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "family-fun-fridays-jan22",
+    "title": "Family Fun Fridays",
+    "description": "Come stay and play at our Nature Center on select Fridays of every…",
+    "type": "one-time",
+    "startDate": "2026-01-22T12:00:00",
+    "endDate": "2026-01-22T13:30:00",
+    "venue": "Riverbend Park",
+    "address": "8700 Potomac Hills St",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 39.0178,
+      "lng": -77.2447
+    },
+    "activityTypes": [
+      "nature",
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/family-fun-fridays/012227",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "full-moon-nature-hike-and-camp-jan22",
+    "title": "Full Moon Nature Hike and Campfire",
+    "description": "Enjoy nature's tranquil beauty and the night sky under a full moon.…",
+    "type": "one-time",
+    "startDate": "2026-01-22T18:00:00",
+    "endDate": "2026-01-22T19:30:00",
+    "venue": "Riverbend Park",
+    "address": "8700 Potomac Hills St",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 39.0178,
+      "lng": -77.2447
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/full-moon-nature-hike-campfire/012227",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "birds-and-beans-jan23",
+    "title": "Birds and Beans",
+    "description": "Enjoy a hot cup of coffee while you hike with a naturalist and look…",
+    "type": "one-time",
+    "startDate": "2026-01-23T10:00:00",
+    "endDate": "2026-01-23T11:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/birds-beans/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "garden-talk-rework-your-garden-jan23",
+    "title": "Garden Talk - Rework Your Garden",
+    "description": "Refresh and reimagine your garden with guidance from an Extension…",
+    "type": "one-time",
+    "startDate": "2026-01-23T10:30:00",
+    "endDate": "2026-01-23T12:00:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 16,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/garden-talk-rework/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "lib-letters-to-santa-herndon-fo-20261214",
+    "title": "Letters to Santa",
+    "description": "Herndon Fortnightly Library Drop in and write a letter to Santa to celebrate the holiday season!",
+    "type": "one-time",
+    "startDate": "2026-12-14T10:00",
+    "endDate": "2026-12-14T18:00",
+    "venue": "Herndon Fortnightly Library",
+    "address": "768 Center St",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9697,
+      "lng": -77.3856
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17913451",
+    "source": "library",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "lib-take-and-make-december-ed-herndon-fo-20261214",
+    "title": "Take and Make: December Edition",
+    "description": "Herndon Fortnightly Library Stop by the information desk for a fun take and make at home craft! Supplies are limited. Ages 5-10.",
+    "type": "one-time",
+    "startDate": "2026-12-14T10:00",
+    "endDate": "2026-12-14T18:00",
+    "venue": "Herndon Fortnightly Library",
+    "address": "768 Center St",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9697,
+      "lng": -77.3856
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18174349",
+    "source": "library",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "lib-winter-train-scavenger-hu-herndon-fo-20261214",
+    "title": "Winter Train Scavenger Hunt",
+    "description": "Herndon Fortnightly Library Stop by the information desk for a fun train filled scavenger hunt!",
+    "type": "one-time",
+    "startDate": "2026-12-14T10:00",
+    "endDate": "2026-12-14T18:00",
+    "venue": "Herndon Fortnightly Library",
+    "address": "768 Center St",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9697,
+      "lng": -77.3856
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17927353",
+    "source": "library",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "find-your-way-in-the-night-sky-dec14",
+    "title": "Find Your Way in the Night Sky- Intro to Star Maps",
+    "description": "This presentation will cover an introduction to sky coordinates, how…",
+    "type": "one-time",
+    "startDate": "2026-12-14T19:30:00",
+    "endDate": "2026-12-14T21:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "science"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/find-way-night-sky-star-maps/121426",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-15"
   }
 ]

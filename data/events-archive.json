@@ -7160,5 +7160,36 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/find-way-night-sky-star-maps/121426",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "animal-tea-party-jan23",
+    "title": "Animal Tea Party",
+    "description": "Join us for a cozy tea party on the farm. Bring your favorite…",
+    "type": "one-time",
+    "startDate": "2026-01-23T11:00:00",
+    "endDate": "2026-01-23T12:30:00",
+    "venue": "Frying Pan Farm Park",
+    "address": "2709 West Ox Rd",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9289,
+      "lng": -77.3506
+    },
+    "activityTypes": [
+      "nature",
+      "arts"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 7
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/animal-tea-party/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-16"
   }
 ]

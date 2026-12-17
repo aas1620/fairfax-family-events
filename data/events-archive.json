@@ -7191,5 +7191,96 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/animal-tea-party/012327",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-16"
+  },
+  {
+    "id": "cozy-creations-and-wellness-wo-jan23",
+    "title": "Cozy Creations and Wellness Workshop",
+    "description": "Learn to crochet a set of coasters and discover essential self-care…",
+    "type": "one-time",
+    "startDate": "2026-01-23T12:00:00",
+    "endDate": "2026-01-23T13:30:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 14,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/cozy-creations-wellness-workshop/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-17"
+  },
+  {
+    "id": "winter-survival-workshop-jan23",
+    "title": "Winter Survival Workshop",
+    "description": "Participants will learn about different outdoor survival skills such…",
+    "type": "one-time",
+    "startDate": "2026-01-23T13:00:00",
+    "endDate": "2026-01-23T14:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "arts",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 12,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/winter-survival-workshop/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-17"
+  },
+  {
+    "id": "skiing-penguins-and-snowman-fu-jan23",
+    "title": "Skiing Penguins and Snowman Fun",
+    "description": "Create fun crafts and activities. Build and race penguins and create…",
+    "type": "one-time",
+    "startDate": "2026-01-23T13:00:00",
+    "endDate": "2026-01-23T14:30:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 9
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/skiing-penguins-snowman-fun/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-17"
   }
 ]

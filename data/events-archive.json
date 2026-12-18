@@ -7282,5 +7282,35 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/skiing-penguins-snowman-fun/012327",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-17"
+  },
+  {
+    "id": "making-ice-and-ice-cream-at-wa-jan23",
+    "title": "Making Ice and Ice Cream at Walney",
+    "description": "Crank ice cream and try using ice tongs, as you discover how ice was…",
+    "type": "one-time",
+    "startDate": "2026-01-23T13:00:00",
+    "endDate": "2026-01-23T14:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/making-ice-cream-walney/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-18"
   }
 ]

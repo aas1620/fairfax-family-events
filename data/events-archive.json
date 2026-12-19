@@ -7312,5 +7312,128 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/making-ice-cream-walney/012327",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-18"
+  },
+  {
+    "id": "hot-cocoa-wetland-night-hike-jan23",
+    "title": "Hot Cocoa Wetland Night Hike",
+    "description": "Sip hot cocoa and join a naturalist for a special winter wonder…",
+    "type": "one-time",
+    "startDate": "2026-01-23T16:00:00",
+    "endDate": "2026-01-23T17:30:00",
+    "venue": "Huntley Meadows Park",
+    "address": "3701 Lockheed Blvd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7567,
+      "lng": -77.0989
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/hot-cocoa-wetland-night-hike/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-19"
+  },
+  {
+    "id": "campfire-saturdays-stargazing-jan23",
+    "title": "Campfire Saturdays - Stargazing",
+    "description": "Enjoy an evening in the woods and learn about the constellations,…",
+    "type": "one-time",
+    "startDate": "2026-01-23T16:45:00",
+    "endDate": "2026-01-23T18:15:00",
+    "venue": "Lake Fairfax Park",
+    "address": "1400 Lake Fairfax Dr",
+    "city": "Reston",
+    "coordinates": {
+      "lat": 38.9614,
+      "lng": -77.3419
+    },
+    "activityTypes": [
+      "science",
+      "adventure",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-fairfax/campfire-saturdays-stargazing/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-19"
+  },
+  {
+    "id": "lake-accotink-after-dark-lante-jan23",
+    "title": "Lake Accotink After Dark - Lantern and Lore",
+    "description": "As the sun sets over Lake Accotink, grab a lantern and join a…",
+    "type": "one-time",
+    "startDate": "2026-01-23T17:30:00",
+    "endDate": "2026-01-23T19:00:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/after-dark-lantern-lore/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-19"
+  },
+  {
+    "id": "winter-lecture-the-rose-geek-jan24",
+    "title": "Winter Lecture - The Rose Geek",
+    "description": "Join Kimberley Dean, better known as The Rose Geek, a Master…",
+    "type": "one-time",
+    "startDate": "2026-01-24T13:30:00",
+    "endDate": "2026-01-24T15:00:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 16,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/winter-lecture-rose-geek/012427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-19"
   }
 ]

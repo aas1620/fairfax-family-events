@@ -7435,5 +7435,216 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/winter-lecture-rose-geek/012427",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-19"
+  },
+  {
+    "id": "winter-engineering-challenge-jan24",
+    "title": "Winter Engineering Challenge",
+    "description": "Celebrate the cold with an engineering challenge with a seasonal…",
+    "type": "one-time",
+    "startDate": "2026-01-24T14:00:00",
+    "endDate": "2026-01-24T15:30:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "seasonal"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 10
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/winter-engineering-challenge/012427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-20"
+  },
+  {
+    "id": "owl-prowl-jan24",
+    "title": "Owl Prowl",
+    "description": "Discover the amazing world of owls. Learn about their unique…",
+    "type": "one-time",
+    "startDate": "2026-01-24T18:00:00",
+    "endDate": "2026-01-24T19:30:00",
+    "venue": "Hidden Pond Nature Center",
+    "address": "8511 Greeley Blvd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7867,
+      "lng": -77.2267
+    },
+    "activityTypes": [
+      "nature",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/owl-prowl/012427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-20"
+  },
+  {
+    "id": "introduction-to-telescopes-jan25",
+    "title": "Introduction to Telescopes",
+    "description": "For those who are new to using a telescope or contemplating…",
+    "type": "one-time",
+    "startDate": "2026-01-25T19:30:00",
+    "endDate": "2026-01-25T21:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/introduction-telescopes/012527",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-20"
+  },
+  {
+    "id": "roundup-playtime-jan27",
+    "title": "Roundup Playtime",
+    "description": "Enjoy 2 hours of unstructured themed play time to meet new friends…",
+    "type": "one-time",
+    "startDate": "2026-01-27T10:00:00",
+    "endDate": "2026-01-27T11:30:00",
+    "venue": "Frying Pan Farm Park",
+    "address": "2709 West Ox Rd",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9289,
+      "lng": -77.3506
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 1,
+      "max": 6
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/roundup-playtime/012627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-20"
+  },
+  {
+    "id": "wildschool-wednesdays-for-home-jan27",
+    "title": "Wildschool Wednesdays for Homeschoolers",
+    "description": "A weekly homeschool drop-in for kids. Each Wednesday afternoon…",
+    "type": "one-time",
+    "startDate": "2026-01-27T13:00:00",
+    "endDate": "2026-01-27T14:30:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 12
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/wildschool-wednesdays-homeschoolers/012727",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-20"
+  },
+  {
+    "id": "animal-feeding-jan27",
+    "title": "Animal Feeding",
+    "description": "It's dinner time at the nature center and worms and insects are on…",
+    "type": "one-time",
+    "startDate": "2026-01-27T16:30:00",
+    "endDate": "2026-01-27T18:00:00",
+    "venue": "Hidden Pond Nature Center",
+    "address": "8511 Greeley Blvd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7867,
+      "lng": -77.2267
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/animal-feeding/012727",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-20"
+  },
+  {
+    "id": "sunrise-cinema-in-the-garden-h-jan29",
+    "title": "Sunrise Cinema in the Garden - Hoppers",
+    "description": "Explore the tropical plants in the glasshouse then step into a cozy…",
+    "type": "one-time",
+    "startDate": "2026-01-29T10:00:00",
+    "endDate": "2026-01-29T11:30:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/sunrise-cinema-hoppers/012927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-20"
   }
 ]

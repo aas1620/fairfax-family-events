@@ -7646,5 +7646,68 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/sunrise-cinema-hoppers/012927",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-20"
+  },
+  {
+    "id": "animal-tea-party-jan29",
+    "title": "Animal Tea Party",
+    "description": "Join us for a cozy tea party on the farm. Bring your favorite…",
+    "type": "one-time",
+    "startDate": "2026-01-29T14:00:00",
+    "endDate": "2026-01-29T15:30:00",
+    "venue": "Frying Pan Farm Park",
+    "address": "2709 West Ox Rd",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9289,
+      "lng": -77.3506
+    },
+    "activityTypes": [
+      "nature",
+      "arts"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 7
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/animal-tea-party/012927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-21"
+  },
+  {
+    "id": "world-wetlands-day-sketch-hike-jan30",
+    "title": "World Wetlands Day Sketch Hike",
+    "description": "Celebrate World Wetlands Day by joining park naturalist and artist…",
+    "type": "one-time",
+    "startDate": "2026-01-30T10:00:00",
+    "endDate": "2026-01-30T11:30:00",
+    "venue": "Huntley Meadows Park",
+    "address": "3701 Lockheed Blvd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7567,
+      "lng": -77.0989
+    },
+    "activityTypes": [
+      "nature",
+      "arts",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 10,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/world-wetlands-day-sketch-hike/013027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-21"
   }
 ]

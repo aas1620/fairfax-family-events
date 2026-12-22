@@ -7709,5 +7709,156 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/world-wetlands-day-sketch-hike/013027",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-21"
+  },
+  {
+    "id": "conservation-escape-room-jan30",
+    "title": "Conservation Escape Room",
+    "description": "The local ecosystem is unraveling and needs your help. Work in teams…",
+    "type": "one-time",
+    "startDate": "2026-01-30T15:00:00",
+    "endDate": "2026-01-30T16:30:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 13,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/conservation-escape-room/013027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "historic-radios-on-the-farm-jan30",
+    "title": "Historic Radios on the Farm",
+    "description": "Few things improved the daily life of the farm family more than the…",
+    "type": "one-time",
+    "startDate": "2026-01-30T16:00:00",
+    "endDate": "2026-01-30T17:30:00",
+    "venue": "Frying Pan Farm Park",
+    "address": "2709 West Ox Rd",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9289,
+      "lng": -77.3506
+    },
+    "activityTypes": [
+      "history"
+    ],
+    "ageRange": {
+      "min": 14,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/historic-radios/013027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "family-owl-outing-jan30",
+    "title": "Family Owl Outing",
+    "description": "Discover the secret world of owls. Learn what makes these raptors…",
+    "type": "one-time",
+    "startDate": "2026-01-30T17:45:00",
+    "endDate": "2026-01-30T19:15:00",
+    "venue": "Huntley Meadows Park",
+    "address": "3701 Lockheed Blvd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7567,
+      "lng": -77.0989
+    },
+    "activityTypes": [
+      "nature",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/family-owl-outing/013027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "candle-making-by-campfire-jan31",
+    "title": "Candle Making by Campfire",
+    "description": "Enjoy the warmth of a campfire while you create a hand-dipped candle…",
+    "type": "one-time",
+    "startDate": "2026-01-31T10:00:00",
+    "endDate": "2026-01-31T11:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/candle-making-campfire/013127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "caribbean-reef-puppet-show-jan31",
+    "title": "Caribbean Reef Puppet Show",
+    "description": "Join an octopus, ray, shark, lobster and all their friends in this…",
+    "type": "one-time",
+    "startDate": "2026-01-31T15:00:00",
+    "endDate": "2026-01-31T16:30:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 7
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/caribbean-reef-puppet-show/013127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-22"
   }
 ]

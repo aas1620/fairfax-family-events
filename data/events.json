@@ -659,51 +659,21 @@
     "lastUpdated": "2026-01-15"
   },
   {
-    "id": "sleigh-the-day-with-winter-cam-dec21",
-    "title": "Sleigh the Day with Winter Camps",
-    "description": "A chill in the air doesn’t slow down the fun at winter camps! Don’t miss all…",
+    "id": "lib-toddler-storytime-chantilly--20261222",
+    "title": "Toddler Storytime",
+    "description": "Registration required. resenter: Sailaja Vedula Chantilly Meeting Room Chantilly Regional Library Join us for a fun early literacy Toddler Storytime. We will share books, songs and body movement that encourages interaction between you and your Toddler. Ages 13-23 months. **Please register each child separately. There is no need to register adults who will be attending.",
     "type": "one-time",
-    "startDate": "2026-12-21T09:00:00",
-    "endDate": "2026-12-21T10:30:00",
-    "venue": "Camps",
-    "address": "Fairfax County",
-    "city": "Fairfax",
+    "startDate": "2026-12-22T10:15",
+    "endDate": "2026-12-22T10:45",
+    "venue": "Chantilly Regional Library",
+    "address": "4000 Stringfellow Rd",
+    "city": "Chantilly",
     "coordinates": {
-      "lat": 38.8462,
-      "lng": -77.3064
+      "lat": 38.8953,
+      "lng": -77.4311
     },
     "activityTypes": [
       "educational"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 99
-    },
-    "cost": {
-      "amount": 8,
-      "per": "person"
-    },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://www.fairfaxcounty.gov/parks/camps/sleigh-day-winter-camps/122126",
-    "source": "fairfax-parks",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "lib-letters-to-santa-herndon-fo-20261221",
-    "title": "Letters to Santa",
-    "description": "Herndon Fortnightly Library Drop in and write a letter to Santa to celebrate the holiday season!",
-    "type": "one-time",
-    "startDate": "2026-12-21T10:00",
-    "endDate": "2026-12-21T18:00",
-    "venue": "Herndon Fortnightly Library",
-    "address": "768 Center St",
-    "city": "Herndon",
-    "coordinates": {
-      "lat": 38.9697,
-      "lng": -77.3856
-    },
-    "activityTypes": [
-      "arts"
     ],
     "ageRange": {
       "min": 0,
@@ -713,78 +683,18 @@
       "amount": 0,
       "per": "free"
     },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17913457",
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15022885",
     "source": "library",
-    "lastUpdated": "2026-12-21"
+    "lastUpdated": "2026-12-22"
   },
   {
-    "id": "lib-winter-train-scavenger-hu-herndon-fo-20261221",
-    "title": "Winter Train Scavenger Hunt",
-    "description": "Herndon Fortnightly Library Stop by the information desk for a fun train filled scavenger hunt!",
+    "id": "lib-baby-bounce-read-tysons-pim-20261222",
+    "title": "Baby Bounce & Read",
+    "description": "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2 Tysons-Pimmit Regional Library Join us for songs, bounces, and stories for you and baby. Build an early literacy foundation while enjoying time together in your lap. Meets in person at Tysons Pimmit Library. Space limited to 35 children with one caregiver each. Entrance tickets are provided first come, first served at the Information Desk 30 minutes before the program begins. This class is best for babies 0 - 1.5 years (non-walkers).",
     "type": "one-time",
-    "startDate": "2026-12-21T10:00",
-    "endDate": "2026-12-21T18:00",
-    "venue": "Herndon Fortnightly Library",
-    "address": "768 Center St",
-    "city": "Herndon",
-    "coordinates": {
-      "lat": 38.9697,
-      "lng": -77.3856
-    },
-    "activityTypes": [
-      "physical-play"
-    ],
-    "ageRange": {
-      "min": 3,
-      "max": 5
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 4,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17927354",
-    "source": "library",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "candy-canes-and-cocoa-dec21",
-    "title": "Candy Canes and Cocoa",
-    "description": "Decorate candy canes made by our blacksmith, explore holiday…",
-    "type": "one-time",
-    "startDate": "2026-12-21T10:00:00",
-    "endDate": "2026-12-21T11:30:00",
-    "venue": "Colvin Run Mill",
-    "address": "10017 Colvin Run Rd",
-    "city": "Great Falls",
-    "coordinates": {
-      "lat": 38.9378,
-      "lng": -77.2442
-    },
-    "activityTypes": [
-      "seasonal"
-    ],
-    "ageRange": {
-      "min": 4,
-      "max": 99
-    },
-    "cost": {
-      "amount": 8,
-      "per": "person"
-    },
-    "exhaustionRating": 3,
-    "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/candy-canes-cocoa/122126",
-    "source": "fairfax-parks",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "lib-playdate-cafe-tysons-pim-20261221",
-    "title": "Playdate Cafe",
-    "description": "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2 Tysons-Pimmit Regional Library Unstructured play time for kids 0-5 and their adult caregivers - meet in our Meeting Room space to enjoy free-play and socialize in an informal setting - some toys available.",
-    "type": "one-time",
-    "startDate": "2026-12-21T10:15",
-    "endDate": "2026-12-21T12:00",
+    "startDate": "2026-12-22T10:30",
+    "endDate": "2026-12-22T11:00",
     "venue": "Tysons-Pimmit Regional Library",
     "address": "7584 Leesburg Pike",
     "city": "Falls Church",
@@ -793,36 +703,6 @@
       "lng": -77.2069
     },
     "activityTypes": [
-      "physical-play"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 4,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17808942",
-    "source": "library",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "lib-babies-books-pohick-reg-20261221",
-    "title": "Babies & Books",
-    "description": "Pohick Meeting Room 1, Pohick Meeting Room 2 Pohick Regional Library Songs, rhymes, stories and activities for baby and you. Birth-18 months with adult. Limit 15 babies with caregiver on a first come, first serve basis. Tickets will be distributed at the information desk starting at 10 AM.",
-    "type": "one-time",
-    "startDate": "2026-12-21T10:30",
-    "endDate": "2026-12-21T11:00",
-    "venue": "Pohick Regional Library",
-    "address": "6450 Sydenstricker Rd",
-    "city": "Burke",
-    "coordinates": {
-      "lat": 38.7511,
-      "lng": -77.2717
-    },
-    "activityTypes": [
       "educational"
     ],
     "ageRange": {
@@ -834,17 +714,17 @@
       "per": "free"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16531014",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17124829",
     "source": "library",
-    "lastUpdated": "2026-12-21"
+    "lastUpdated": "2026-12-22"
   },
   {
-    "id": "lib-preschool-storytime-thomas-jef-20261221",
-    "title": "Preschool Storytime",
-    "description": "resenter: Logan Counard Thomas Jefferson Meeting Room 1, Thomas Jefferson Meeting Room 2 Thomas Jefferson Library Storytime for preschoolers who love stories! Enjoy hand-picked stories, games, and songs. Get engaged with great books, and practice early literacy skills! Tickets will be available on a first-come-first-served basis beginning at 10:15 AM. Ages 2 1/2 - 5 with adult.",
+    "id": "lib-toddler-storytime-thomas-jef-20261222",
+    "title": "Toddler Storytime",
+    "description": "resenter: Logan Counard Thomas Jefferson Meeting Room 1, Thomas Jefferson Meeting Room 2 Thomas Jefferson Library Thomas Jefferson Library's ultra-fun storytime for toddlers! Each storytime will feature singing, dancing, rhyming, and storytelling fun. This event is designed to be high-energy and fun to keep toddlers engaged as we work together to develop early literacy skills. Tickets will be available on a first-come-first-served basis at 10:00 AM. Children aged 1.5 - 3 years with a caregiver.",
     "type": "one-time",
-    "startDate": "2026-12-21T10:30",
-    "endDate": "2026-12-21T11:00",
+    "startDate": "2026-12-22T10:30",
+    "endDate": "2026-12-22T11:00",
     "venue": "Thomas Jefferson Library",
     "address": "7415 Arlington Blvd",
     "city": "Falls Church",
@@ -856,31 +736,31 @@
       "educational"
     ],
     "ageRange": {
-      "min": 3,
-      "max": 5
+      "min": 0,
+      "max": 2
     },
     "cost": {
       "amount": 0,
       "per": "free"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17135682",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17135703",
     "source": "library",
-    "lastUpdated": "2026-12-21"
+    "lastUpdated": "2026-12-22"
   },
   {
-    "id": "lib-fire-safety-storytime-tysons-pim-20261221",
-    "title": "Fire Safety Storytime",
-    "description": "resenter: Dawn Kestner Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2 Tysons-Pimmit Regional Library Come to Tysons-Pimmit Library and learn about fire safety! This program is for children, all ages are welcome (under 12 years old should be with an adult). We will focus upon the importance of safe practices with lighters and matches, as well as introducing firefighters as heroes and helpers. Informational brochures will be available to take home. If possible, as long as no emergencie",
+    "id": "lib-toddler-storytime-lorton-lib-20261222",
+    "title": "Toddler Storytime",
+    "description": "Registration required. Lorton Meeting Room Lorton Library Storytime for Ages 18-36 months Interactive Storytime with books, songs and movement for toddlers. Registration Registration required for all Toddler Children (Ages 18-36 months) attending. *Late arrivals are not guaranteed admission.",
     "type": "one-time",
-    "startDate": "2026-12-21T13:00",
-    "endDate": "2026-12-21T14:00",
-    "venue": "Tysons-Pimmit Regional Library",
-    "address": "7584 Leesburg Pike",
-    "city": "Falls Church",
+    "startDate": "2026-12-22T10:30",
+    "endDate": "2026-12-22T11:00",
+    "venue": "Lorton Library",
+    "address": "9520 Richmond Hwy",
+    "city": "Lorton",
     "coordinates": {
-      "lat": 38.9044,
-      "lng": -77.2069
+      "lat": 38.7042,
+      "lng": -77.0922
     },
     "activityTypes": [
       "educational"
@@ -894,58 +774,59 @@
       "per": "free"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18065841",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16525825",
     "source": "library",
-    "lastUpdated": "2026-12-21"
+    "lastUpdated": "2026-12-22"
   },
   {
-    "id": "lib-bubble-dance-party-herndon-fo-20261221",
-    "title": "Bubble Dance Party",
-    "description": "Herndon Fortnightly Meeting Room Herndon Fortnightly Library Get ready to move, groove, and pop into fun at the library. Join us for a high energy dance party filled with music, movement, and bubbles! For ages 0-5 with caregiver.",
+    "id": "lib-toddler-storytime-burke-cent-20261222",
+    "title": "Toddler Storytime",
+    "description": "Burke Centre Meeting Room, Burke Centre Meeting Room 117 Burke Centre Library Build your child's early literacy skills with stories, songs, and rhymes followed by playtime to develop their social skills. Ages 18-36 months with caregiver. UPDATE: Storytime will no longer require registration.",
     "type": "one-time",
-    "startDate": "2026-12-21T14:00",
-    "endDate": "2026-12-21T14:30",
-    "venue": "Herndon Fortnightly Library",
-    "address": "768 Center St",
-    "city": "Herndon",
+    "startDate": "2026-12-22T10:30",
+    "endDate": "2026-12-22T11:00",
+    "venue": "Burke Centre Library",
+    "address": "5935 Freds Oak Rd",
+    "city": "Burke",
     "coordinates": {
-      "lat": 38.9697,
-      "lng": -77.3856
+      "lat": 38.7934,
+      "lng": -77.2892
     },
     "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16389658",
+    "source": "library",
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "lib-preschool-storytime-oakton-lib-20261222",
+    "title": "Preschool Storytime",
+    "description": "resenter: Marcia Jackson Oakton Meeting Room 1, Oakton Meeting Room 2 Oakton Library Interactive stories, songs, and action rhymes. This storytime will have a December holiday theme with stories about Santa, Christmas trees, reindeer, and more! For ages 3-5 with a caregiver. No registration or tickets required. Doors close when room capacity is reached.",
+    "type": "one-time",
+    "startDate": "2026-12-22T10:30",
+    "endDate": "2026-12-22T11:15",
+    "venue": "Oakton Library",
+    "address": "10304 Lynnhaven Pl",
+    "city": "Oakton",
+    "coordinates": {
+      "lat": 38.8867,
+      "lng": -77.3006
+    },
+    "activityTypes": [
+      "educational",
       "music"
     ],
     "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17193438",
-    "source": "library",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "lib-kids-crafternoon-city-of-fa-20261221",
-    "title": "Kids Crafternoon",
-    "description": "City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library Get creative and craft whatever your imagination inspires using our craft supplies. For ages 3-12.",
-    "type": "one-time",
-    "startDate": "2026-12-21T14:30",
-    "endDate": "2026-12-21T15:30",
-    "venue": "City of Fairfax Regional Library",
-    "address": "10360 North St",
-    "city": "Fairfax",
-    "coordinates": {
-      "lat": 38.8462,
-      "lng": -77.3064
-    },
-    "activityTypes": [
-      "arts"
-    ],
-    "ageRange": {
       "min": 3,
       "max": 5
     },
@@ -954,137 +835,17 @@
       "per": "free"
     },
     "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17817360",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17321954",
     "source": "library",
-    "lastUpdated": "2026-12-21"
+    "lastUpdated": "2026-12-22"
   },
   {
-    "id": "lib-movie-matinee-and-grinch--oakton-lib-20261221",
-    "title": "Movie Matinee and Grinch Activities: How the Grinch Stole Christmas",
-    "description": "resenter: Anita Toth Oakton Meeting Room 1, Oakton Meeting Room 2 Oakton Library Come to Oakton library and enjoy your favorite holiday movie (How the Grinch Stole Christmas) and participate in some Grinchy activities in celebration of our Winter Reading Adventure and the holiday season. Light refreshments provided. Synopsis: On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin Christmas for all of the citizens of the town. PG 105 minutes",
+    "id": "lib-baby-me-storytime-at-hern-herndon-fo-20261222",
+    "title": "Baby & Me Storytime at Herndon Library",
+    "description": "Herndon Fortnightly Meeting Room Herndon Fortnightly Library Lapsit for babies in arms with songs, bouncing rhymes, a story and more. Babies will remain in caregiver's arm during the program. Ages birth to 18 months with adult. Space is limited. Please arrive early. Late arrivals are not guaranteed admission. --- Tips for a Successful Storytime Sit, sing, & listen to stories together. The more you participate in storytime, the more children will participate, enjoy, and learn from storytime. Plea",
     "type": "one-time",
-    "startDate": "2026-12-21T14:30",
-    "endDate": "2026-12-21T16:00",
-    "venue": "Oakton Library",
-    "address": "10304 Lynnhaven Pl",
-    "city": "Oakton",
-    "coordinates": {
-      "lat": 38.8867,
-      "lng": -77.3006
-    },
-    "activityTypes": [
-      "educational"
-    ],
-    "ageRange": {
-      "min": 3,
-      "max": 5
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18000937",
-    "source": "library",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "lib-holiday-movie-elf-2003-richard-by-20261221",
-    "title": "Holiday Movie: Elf 2003",
-    "description": "Richard Byrd Meeting Room 1, Richard Byrd Meeting Room 2 Richard Byrd Library Grab your popcorn and your Christmas cheer for Elf at Richard Byrd. This move is rated PG. All ages",
-    "type": "one-time",
-    "startDate": "2026-12-21T15:00",
-    "endDate": "2026-12-21T17:00",
-    "venue": "Richard Byrd Library",
-    "address": "7250 Commerce St",
-    "city": "Springfield",
-    "coordinates": {
-      "lat": 38.7736,
-      "lng": -77.1806
-    },
-    "activityTypes": [
-      "educational"
-    ],
-    "ageRange": {
-      "min": 5,
-      "max": 12
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17544779",
-    "source": "library",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "lib-maker-monday-kings-park-20261221",
-    "title": "Maker Monday",
-    "description": "Kings Park Meeting Room Kings Park Library Join us for open hours of the Maker Cart. Explore robotics, try out new art forms, and check out STEM tools! Tools to explore include Sphero robots, Cubelets, snap circuits, a Chomp Saw for cardboard creations, STEAM games, origami, and more. Recommended for ages 6+, open to children, teens, and adults. No registration required.",
-    "type": "one-time",
-    "startDate": "2026-12-21T16:00",
-    "endDate": "2026-12-21T17:30",
-    "venue": "Kings Park Library",
-    "address": "9000 Burke Lake Rd",
-    "city": "Burke",
-    "coordinates": {
-      "lat": 38.8061,
-      "lng": -77.2803
-    },
-    "activityTypes": [
-      "arts"
-    ],
-    "ageRange": {
-      "min": 5,
-      "max": 12
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15191275",
-    "source": "library",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "winter-solstice-evening-walk-dec21",
-    "title": "Winter Solstice Evening Walk",
-    "description": "Celebrate the first day of winter and shortest day of the year with a…",
-    "type": "one-time",
-    "startDate": "2026-12-21T16:00:00",
-    "endDate": "2026-12-21T17:30:00",
-    "venue": "Huntley Meadows Park",
-    "address": "3701 Lockheed Blvd",
-    "city": "Alexandria",
-    "coordinates": {
-      "lat": 38.7567,
-      "lng": -77.0989
-    },
-    "activityTypes": [
-      "adventure"
-    ],
-    "ageRange": {
-      "min": 5,
-      "max": 99
-    },
-    "cost": {
-      "amount": 8,
-      "per": "person"
-    },
-    "exhaustionRating": 4,
-    "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/winter-solstice-evening-walk/122126",
-    "source": "fairfax-parks",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "lib-maker-monday-lego-club-herndon-fo-20261221",
-    "title": "Maker Monday: Lego Club",
-    "description": "Herndon Fortnightly Maker Lab Herndon Fortnightly Library Today's Maker Monday: Lego Club Have fun, use your imagination and keep your engineering and problem-solving skills flowing with an abundance of LEGO bricks. Creations will be displayed in the library. Ages 5-12 with an adult.",
-    "type": "one-time",
-    "startDate": "2026-12-21T16:30",
-    "endDate": "2026-12-21T18:00",
+    "startDate": "2026-12-22T10:30",
+    "endDate": "2026-12-22T11:30",
     "venue": "Herndon Fortnightly Library",
     "address": "768 Center St",
     "city": "Herndon",
@@ -1093,111 +854,20 @@
       "lng": -77.3856
     },
     "activityTypes": [
-      "arts"
-    ],
-    "ageRange": {
-      "min": 5,
-      "max": 12
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17736932",
-    "source": "library",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "winter-solstice-campfire-dec21",
-    "title": "Winter Solstice Campfire",
-    "description": "Celebrate the winter solstice at Riverbend Park. Take a hike with a…",
-    "type": "one-time",
-    "startDate": "2026-12-21T18:00:00",
-    "endDate": "2026-12-21T19:30:00",
-    "venue": "Riverbend Park",
-    "address": "8700 Potomac Hills St",
-    "city": "Great Falls",
-    "coordinates": {
-      "lat": 39.0178,
-      "lng": -77.2447
-    },
-    "activityTypes": [
-      "adventure"
-    ],
-    "ageRange": {
-      "min": 6,
-      "max": 99
-    },
-    "cost": {
-      "amount": 8,
-      "per": "person"
-    },
-    "exhaustionRating": 4,
-    "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/winter-solstice-campfire/122126",
-    "source": "fairfax-parks",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "lib-easy-engineering-oakton-lib-20261221",
-    "title": "Easy Engineering",
-    "description": "Registration required. resenter: Vishruth Nadikattu (Vishi) Oakton Meeting Room 1, Oakton Meeting Room 2 Oakton Library Join us at Oakton Library and learn about engineering by using STEAM (science, technology, engineering, art, & math) concepts while you explore forces of motion, chemistry, sound, and so much more! Registration is required, but walk-ins are welcome if space is available. Designed for ages 6-12.",
-    "type": "one-time",
-    "startDate": "2026-12-21T18:30",
-    "endDate": "2026-12-21T19:15",
-    "venue": "Oakton Library",
-    "address": "10304 Lynnhaven Pl",
-    "city": "Oakton",
-    "coordinates": {
-      "lat": 38.8867,
-      "lng": -77.3006
-    },
-    "activityTypes": [
-      "science",
-      "arts"
-    ],
-    "ageRange": {
-      "min": 5,
-      "max": 12
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17370979",
-    "source": "library",
-    "lastUpdated": "2026-12-21"
-  },
-  {
-    "id": "rainbows-haloes-glories-dec21",
-    "title": "Rainbows, Haloes & Glories",
-    "description": "Learn about common and some uncommon phenomena you can see in the day…",
-    "type": "one-time",
-    "startDate": "2026-12-21T19:30:00",
-    "endDate": "2026-12-21T21:00:00",
-    "venue": "Turner Farm",
-    "address": "925 Springvale Rd",
-    "city": "Great Falls",
-    "coordinates": {
-      "lat": 38.9728,
-      "lng": -77.2867
-    },
-    "activityTypes": [
       "educational"
     ],
     "ageRange": {
-      "min": 8,
-      "max": 99
+      "min": 0,
+      "max": 2
     },
     "cost": {
-      "amount": 8,
-      "per": "person"
+      "amount": 0,
+      "per": "free"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/rainbows-haloes-glories/122126",
-    "source": "fairfax-parks",
-    "lastUpdated": "2026-12-21"
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17155763",
+    "source": "library",
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": "wild-winter-holiday-break-dec22",
@@ -1228,7 +898,190 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/wild-winter-holiday-break/122226",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-21"
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "lib-weather-science-for-kids--pohick-reg-20261222",
+    "title": "Weather Science for Kids:  Rain and Clouds",
+    "description": "Pohick Meeting Room 1, Pohick Meeting Room 2 Pohick Regional Library We are all familiar with clouds ~ and rain! Have you ever wondered where they comes from? What weather conditions cause clouds to form, and what causes rain to fall? Learn a bit about weather, and then make a cloud-in-a-jar. Spaces are limited; pick up tickets starting at 12:30.",
+    "type": "one-time",
+    "startDate": "2026-12-22T13:00",
+    "endDate": "2026-12-22T14:00",
+    "venue": "Pohick Regional Library",
+    "address": "6450 Sydenstricker Rd",
+    "city": "Burke",
+    "coordinates": {
+      "lat": 38.7511,
+      "lng": -77.2717
+    },
+    "activityTypes": [
+      "science",
+      "arts"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17098310",
+    "source": "library",
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "lib-back-to-bach-project-oakton-lib-20261222",
+    "title": "Back to Bach Project",
+    "description": "Registration required. resenter: Justin Lee and Friends Oakton Meeting Room 1, Oakton Meeting Room 2 Oakton Library Young teen musicians hope to inspire music and arts education in children through programs that emphasize the value of music and the arts. In this educational in-person presentation, the teens will share some of their favorite musical pieces and teach children how the various instruments work. Come check it out! Designed for school aged children 5-12. Registration is required, but ",
+    "type": "one-time",
+    "startDate": "2026-12-22T14:00",
+    "endDate": "2026-12-22T16:00",
+    "venue": "Oakton Library",
+    "address": "10304 Lynnhaven Pl",
+    "city": "Oakton",
+    "coordinates": {
+      "lat": 38.8867,
+      "lng": -77.3006
+    },
+    "activityTypes": [
+      "science",
+      "arts",
+      "music"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17645407",
+    "source": "library",
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "lib-paint-and-create-city-of-fa-20261222",
+    "title": "Paint and Create",
+    "description": "City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library Free-style craft time. Paint whatever your imagination inspires using our paper, canvas, and paint supplies. Wear old clothes - this might get messy! For ages 6-12. REGISTRATION No registration required but supplies may be limited.",
+    "type": "one-time",
+    "startDate": "2026-12-22T14:30",
+    "endDate": "2026-12-22T15:30",
+    "venue": "City of Fairfax Regional Library",
+    "address": "10360 North St",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17817394",
+    "source": "library",
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "lib-kids-crafternoon-centrevill-20261222",
+    "title": "Kids Crafternoon",
+    "description": "Centreville Meeting Room 1, Centreville Meeting Room 2 Centreville Regional Library Get creative and craft whatever your imagination inspires using our craft supplies. For ages 3-12.",
+    "type": "one-time",
+    "startDate": "2026-12-22T16:30",
+    "endDate": "2026-12-22T17:30",
+    "venue": "Centreville Regional Library",
+    "address": "14200 St Germain Dr",
+    "city": "Centreville",
+    "coordinates": {
+      "lat": 38.8406,
+      "lng": -77.4289
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17703988",
+    "source": "library",
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "lib-santa-s-workshop-play-gam-oakton-lib-20261222",
+    "title": "Santa's Workshop: Play Games, Decorate Cookies, and Make Cards",
+    "description": "Registration required. Oakton Meeting Room 1, Oakton Meeting Room 2 Oakton Library Come to Oakton library and join us for festive games, cookie decorating, and card-making. The cards will be given to kids with Leukemai and to the healthcare workers. All Ages are welcome! Sponsored by the Friends of Oakton Library, Hearts in Union, and Baked by Annie!",
+    "type": "one-time",
+    "startDate": "2026-12-22T17:00",
+    "endDate": "2026-12-22T18:30",
+    "venue": "Oakton Library",
+    "address": "10304 Lynnhaven Pl",
+    "city": "Oakton",
+    "coordinates": {
+      "lat": 38.8867,
+      "lng": -77.3006
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17380291",
+    "source": "library",
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "lib-sleepy-storytime-tysons-pim-20261222",
+    "title": "Sleepy Storytime",
+    "description": "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2 Tysons-Pimmit Regional Library Prepare for bedtime and join us for a special sleepy storytime! Wear pajamas and bring your favortie stuffed animal. Space limited to 25 children with up to two caregivers per child. No registration. Entrance tickets are provided first come, first served at the Information Desk 30 minutes before the program begins. For children from birth to 5 years.",
+    "type": "one-time",
+    "startDate": "2026-12-22T19:00",
+    "endDate": "2026-12-22T19:30",
+    "venue": "Tysons-Pimmit Regional Library",
+    "address": "7584 Leesburg Pike",
+    "city": "Falls Church",
+    "coordinates": {
+      "lat": 38.9044,
+      "lng": -77.2069
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17677215",
+    "source": "library",
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": "full-moon-nature-hike-and-camp-dec23",
@@ -1259,7 +1112,7 @@
     "exhaustionRating": 4,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/full-moon-nature-hike-campfire/122326",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-21"
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": "snake-and-turtle-feeding-dec28",
@@ -1289,6 +1142,6 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/snake-turtle-feeding/122826",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-21"
+    "lastUpdated": "2026-12-22"
   }
 ]

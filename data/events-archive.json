@@ -7860,5 +7860,35 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/caribbean-reef-puppet-show/013127",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "exploring-mysterious-moons-of--feb01",
+    "title": "Exploring Mysterious Moons of our Solar System",
+    "description": "Take a tour of some of the most exciting moons orbiting the planets…",
+    "type": "one-time",
+    "startDate": "2026-02-01T19:30:00",
+    "endDate": "2026-02-01T21:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/exploring-mysterious-moons-solar-system/020126",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-23"
   }
 ]

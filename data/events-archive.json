@@ -7890,5 +7890,35 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/exploring-mysterious-moons-solar-system/020126",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-23"
+  },
+  {
+    "id": "nature-tots-feb03",
+    "title": "Nature Tots",
+    "description": "Bring your toddler to explore nature through sight, sound, smell and…",
+    "type": "one-time",
+    "startDate": "2026-02-03T10:00:00",
+    "endDate": "2026-02-03T11:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 1,
+      "max": 3
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/nature-tots/020326",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-24"
   }
 ]

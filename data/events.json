@@ -659,6 +659,217 @@
     "lastUpdated": "2026-01-15"
   },
   {
+    "id": "lib-scavenger-hunt-pohick-reg-20261226",
+    "title": "Scavenger Hunt!",
+    "description": "ll Day Event Pohick Regional Library Some animals change colors to camouflage during winter. Find these summer animals in their winter coats/feathers! Then return to the desk to receive a sticker!",
+    "type": "one-time",
+    "startDate": "2026-12-26T00:00",
+    "endDate": "2026-12-26T23:59",
+    "venue": "Pohick Regional Library",
+    "address": "6450 Sydenstricker Rd",
+    "city": "Burke",
+    "coordinates": {
+      "lat": 38.7511,
+      "lng": -77.2717
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18050067",
+    "source": "library",
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "id": "lib-baby-storytime-generosity-john-marsh-20261226",
+    "title": "Baby Storytime - Generosity Theme",
+    "description": "Registration required. resenter: Leslie Sachlis John Marshall Meeting Room 1, John Marshall Meeting Room 2 John Marshall Library Stories, songs, and rhymes for ages 0-18 months with an adult. Register for a reminder, walk-ins welcome.",
+    "type": "one-time",
+    "startDate": "2026-12-26T10:30",
+    "endDate": "2026-12-26T11:00",
+    "venue": "John Marshall Library",
+    "address": "6209 Rose Hill Dr",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7683,
+      "lng": -77.1022
+    },
+    "activityTypes": [
+      "educational",
+      "music"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17770696",
+    "source": "library",
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "id": "lib-family-storytime-tysons-pim-20261226",
+    "title": "Family Storytime",
+    "description": "Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2 Tysons-Pimmit Regional Library Experience the joy of playful learning. Children and their caregivers participate in music, movement and song in this program that highlights the natural rhythms in language. Space limited to 25 children with up to two caregivers per child. No registration. Entrance tickets are provided first come, first served at the Information Desk 30 minutes before the program begins. For children from birth to 5 years.",
+    "type": "one-time",
+    "startDate": "2026-12-26T10:30",
+    "endDate": "2026-12-26T11:00",
+    "venue": "Tysons-Pimmit Regional Library",
+    "address": "7584 Leesburg Pike",
+    "city": "Falls Church",
+    "coordinates": {
+      "lat": 38.9044,
+      "lng": -77.2069
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17147598",
+    "source": "library",
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "id": "lib-saturday-morning-storytim-city-of-fa-20261226",
+    "title": "Saturday Morning Storytime",
+    "description": "City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library Storytime for all ages! Read, sing, learn and have fun at the library. This program is designed for kids ages birth to 5. Registration No registration but space is limited to 25 children with up to two caregivers per child. Entrance tickets are provided first come, first served at the Information Desk 30 minutes before the program begins.",
+    "type": "one-time",
+    "startDate": "2026-12-26T10:30",
+    "endDate": "2026-12-26T11:00",
+    "venue": "City of Fairfax Regional Library",
+    "address": "10360 North St",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17249657",
+    "source": "library",
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "id": "lib-saturday-stories-richard-by-20261226",
+    "title": "Saturday Stories",
+    "description": "Richard Byrd Library Join us in the children's area for a storytime designed for families with children ages birth to five. No registration required.",
+    "type": "one-time",
+    "startDate": "2026-12-26T10:30",
+    "endDate": "2026-12-26T11:00",
+    "venue": "Richard Byrd Library",
+    "address": "7250 Commerce St",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7736,
+      "lng": -77.1806
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18282957",
+    "source": "library",
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "id": "lib-playdate-cafe-pohick-reg-20261226",
+    "title": "Playdate Cafe",
+    "description": "Pohick Meeting Room 1, Pohick Meeting Room 2 Pohick Regional Library Kids can play with fun toys and each other while adults have an opportunity to socialize with other adults. Ages 0 - 5 with adult.",
+    "type": "one-time",
+    "startDate": "2026-12-26T10:30",
+    "endDate": "2026-12-26T11:30",
+    "venue": "Pohick Regional Library",
+    "address": "6450 Sydenstricker Rd",
+    "city": "Burke",
+    "coordinates": {
+      "lat": 38.7511,
+      "lng": -77.2717
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17342112",
+    "source": "library",
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "id": "lib-paws-to-read-with-lucy-thomas-jef-20261226",
+    "title": "Paws to Read with Lucy",
+    "description": "Thomas Jefferson Library Read aloud to Lucy, a trained therapy dog. Bring your own book or choose a book from the library. Walk-ins welcome.",
+    "type": "one-time",
+    "startDate": "2026-12-26T14:00",
+    "endDate": "2026-12-26T15:00",
+    "venue": "Thomas Jefferson Library",
+    "address": "7415 Arlington Blvd",
+    "city": "Falls Church",
+    "coordinates": {
+      "lat": 38.8658,
+      "lng": -77.1911
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17140721",
+    "source": "library",
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "id": "snake-and-turtle-feeding-dec28",
     "title": "Snake and Turtle Feeding",
     "description": "Enjoy a brief presentation and demonstration by our animal caretaker…",
@@ -686,6 +897,6 @@
     "exhaustionRating": 3,
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/snake-turtle-feeding/122826",
     "source": "fairfax-parks",
-    "lastUpdated": "2026-12-25"
+    "lastUpdated": "2026-12-26"
   }
 ]

@@ -7920,5 +7920,35 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/nature-tots/020326",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "planet-adventure-night-feb04",
+    "title": "Planet Adventure Night",
+    "description": "This program is a tour of the planets and moons of our Solar System…",
+    "type": "one-time",
+    "startDate": "2026-02-04T18:30:00",
+    "endDate": "2026-02-04T20:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/planet-adventure-night/020427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-29"
   }
 ]

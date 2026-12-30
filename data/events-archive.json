@@ -7950,5 +7950,35 @@
     "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/planet-adventure-night/020427",
     "source": "fairfax-parks",
     "lastUpdated": "2026-12-29"
+  },
+  {
+    "id": "family-skate-and-dance-dr-mart-jan16",
+    "title": "Family Skate and Dance: Dr. Martin Luther King Jr.",
+    "description": "Celebrate the life and legacy of Dr. Martin Luther King Jr. at Franconia Rec…",
+    "type": "one-time",
+    "startDate": "2026-01-16T18:00:00",
+    "endDate": "2026-01-16T19:30:00",
+    "venue": "Reccenter",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/reccenter/franconia/family-skate-night-mlk",
+    "source": "fairfax-parks",
+    "lastUpdated": "2026-12-30"
   }
 ]

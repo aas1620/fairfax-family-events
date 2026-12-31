@@ -659,18 +659,78 @@
     "lastUpdated": "2026-01-15"
   },
   {
-    "id": "lib-goostavo-wants-to-know-centrevill-20261230",
-    "title": "Goostavo Wants to Know!",
-    "description": "ll Day Event Centreville Regional Library Stop by the information desk to see what everyone's favorite library goose is asking today! Answer the \"would you rather\" style poll and see which option will get the most votes. Goostavo is an inquisitive fellow, so he'll be asking a new question every couple of weeks. Make sure you stop by the information desk whenever you're in the library to see if he's asking a new question and check out his fabulous new outfit!",
+    "id": "lib-holiday-card-exchange-reston-reg-20261231",
+    "title": "Holiday Card Exchange",
+    "description": "ll Day Event Presenter: Staff Reston Regional Library Throughout December, swap your unused holiday cards for new, festive designs! The display table is located near the front of the library. All ages.",
     "type": "one-time",
-    "startDate": "2026-12-30T00:00",
-    "endDate": "2026-12-30T23:59",
-    "venue": "Centreville Regional Library",
-    "address": "14200 St Germain Dr",
-    "city": "Centreville",
+    "startDate": "2026-12-31T00:00",
+    "endDate": "2026-12-31T23:59",
+    "venue": "Reston Regional Library",
+    "address": "11925 Bowman Towne Dr",
+    "city": "Reston",
     "coordinates": {
-      "lat": 38.8406,
-      "lng": -77.4289
+      "lat": 38.9592,
+      "lng": -77.3522
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17993427",
+    "source": "library",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "lib-merry-bright-scavenger-hu-reston-reg-20261231",
+    "title": "Merry & Bright Scavenger Hunt",
+    "description": "ll Day Event Presenter: Staff Reston Children's Department Reston Regional Library It may be cold outside, but Reston Regional Library is warm and full of cheer! Cozy creatures, all bundled up for the holidays, are making merry in Children's Section from December 1-31. Find 10 of them for a prize. Ages 0-13, with an adult.",
+    "type": "one-time",
+    "startDate": "2026-12-31T00:00",
+    "endDate": "2026-12-31T23:59",
+    "venue": "Reston Regional Library",
+    "address": "11925 Bowman Towne Dr",
+    "city": "Reston",
+    "coordinates": {
+      "lat": 38.9592,
+      "lng": -77.3522
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18024203",
+    "source": "library",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "lib-winter-train-scavenger-hu-herndon-fo-20261231",
+    "title": "Winter Train Scavenger Hunt",
+    "description": "Herndon Fortnightly Library Stop by the information desk for a fun train filled scavenger hunt!",
+    "type": "one-time",
+    "startDate": "2026-12-31T10:00",
+    "endDate": "2026-12-31T17:00",
+    "venue": "Herndon Fortnightly Library",
+    "address": "768 Center St",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9697,
+      "lng": -77.3856
     },
     "activityTypes": [
       "physical-play"
@@ -684,23 +744,23 @@
       "per": "free"
     },
     "exhaustionRating": 4,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18359034",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17927480",
     "source": "library",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   {
-    "id": "lib-baby-storytime-centrevill-20261230",
-    "title": "Baby Storytime",
-    "description": "resenter: Centreville Regional Library Staff Centreville Meeting Room 1, Centreville Meeting Room 2 Centreville Regional Library Join us for Baby Storytime! We will share songs, rhymes, giggles and favorite books while building an early literacy foundation. Diverse representation and themes may be included. Designed for ages newborn - 23 months with a caregiver. No registration. Space is limited. Please arrive early to receive a ticket.",
+    "id": "lib-baby-lapsit-storytime-thomas-jef-20261231",
+    "title": "Baby Lapsit Storytime",
+    "description": "Thomas Jefferson Meeting Room 1, Thomas Jefferson Meeting Room 2 Thomas Jefferson Library Bond with your baby through songs, movement, and storytelling! Baby Lapsit Storytime is designed for the youngest learners - bounce along to fun songs, stories, and fingerplays all while building an early literacy foundation. Tickets will be available on a first-come-first-served basis beginning at 10:15 AM. Ages 0-18 months with adult.",
     "type": "one-time",
-    "startDate": "2026-12-30T10:30",
-    "endDate": "2026-12-30T11:00",
-    "venue": "Centreville Regional Library",
-    "address": "14200 St Germain Dr",
-    "city": "Centreville",
+    "startDate": "2026-12-31T10:30",
+    "endDate": "2026-12-31T11:00",
+    "venue": "Thomas Jefferson Library",
+    "address": "7415 Arlington Blvd",
+    "city": "Falls Church",
     "coordinates": {
-      "lat": 38.8406,
-      "lng": -77.4289
+      "lat": 38.8658,
+      "lng": -77.1911
     },
     "activityTypes": [
       "educational"
@@ -714,169 +774,17 @@
       "per": "free"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/15538498",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17135653",
     "source": "library",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   {
-    "id": "lib-baby-storytime-burke-cent-20261230",
-    "title": "Baby Storytime",
-    "description": "Burke Centre Meeting Room, Burke Centre Meeting Room 117 Burke Centre Library Connect with your baby through songs, lapsit bounces, and stories. Build an early literacy foundation while enjoying time together in your lap, followed by playtime to develop your baby's social skills. Ages birth-18 months with caregiver. UPDATE: Storytime will no longer require registration.",
+    "id": "lib-toddlin-time-at-tysons-tysons-pim-20261231",
+    "title": "Toddlin' Time at Tysons",
+    "description": "Tysons-Pimmit Regional Library Join us for stories and songs as your child moves and grooves with other toddlers. Build an early literacy foundation while enjoying time together in your lap. Meets in person at Tysons Pimmit Library. Space limited to 35 toddlers with one caregiver each. No registration. Entrance tickets are provided first come, first served at the Information Desk 30 minutes before the program begins. For toddlers ages 1.5 to 3 years (walkers).",
     "type": "one-time",
-    "startDate": "2026-12-30T10:30",
-    "endDate": "2026-12-30T11:00",
-    "venue": "Burke Centre Library",
-    "address": "5935 Freds Oak Rd",
-    "city": "Burke",
-    "coordinates": {
-      "lat": 38.7934,
-      "lng": -77.2892
-    },
-    "activityTypes": [
-      "educational"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16421133",
-    "source": "library",
-    "lastUpdated": "2026-12-30"
-  },
-  {
-    "id": "lib-baby-lap-sit-dolley-mad-20261230",
-    "title": "Baby Lap Sit",
-    "description": "Registration required. resenter: Christina Kerndt Dolley Madison Meeting Room 1, Dolley Madison Meeting Room 2 Dolley Madison Library Join us for rhymes, songs, stories and activities for you and your baby. Build an early literacy foundation while enjoying time together in your lap, with time for adults and babies to play or socialize afterward. Due to the age and short attention span of our audience, we do our best to limit interruptions, so staff will not be able to admit you to the program on",
-    "type": "one-time",
-    "startDate": "2026-12-30T10:30",
-    "endDate": "2026-12-30T11:30",
-    "venue": "Dolley Madison Library",
-    "address": "1244 Oak Ridge Ave",
-    "city": "McLean",
-    "coordinates": {
-      "lat": 38.9339,
-      "lng": -77.1772
-    },
-    "activityTypes": [
-      "educational"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16522812",
-    "source": "library",
-    "lastUpdated": "2026-12-30"
-  },
-  {
-    "id": "lib-cocoa-and-cookies-storyti-city-of-fa-20261230",
-    "title": "Cocoa and Cookies Storytime",
-    "description": "City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library A cozy time made even better with treats from DeClieu! Read, sing, learn and have fun at the library with this week's special winter holiday theme. Thank you to our neighborhood coffee and sandwich shop, Declieu. They are generously providing treats for the attending children. This storytime will be extra tasty! This program is designed for kids ages birth to 5. Registration No registration but ",
-    "type": "one-time",
-    "startDate": "2026-12-30T10:30",
-    "endDate": "2026-12-30T11:30",
-    "venue": "City of Fairfax Regional Library",
-    "address": "10360 North St",
-    "city": "Fairfax",
-    "coordinates": {
-      "lat": 38.8462,
-      "lng": -77.3064
-    },
-    "activityTypes": [
-      "arts"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17983561",
-    "source": "library",
-    "lastUpdated": "2026-12-30"
-  },
-  {
-    "id": "lib-noon-year-s-eve-party-lorton-lib-20261230",
-    "title": "Noon Year's Eve Party",
-    "description": "Registration required. Lorton Meeting Room Lorton Library Ages 0-8 years old Do you have little ones that are excited about the New Year Celebration, but probably won't be able to stay up? At Lorton Library, we will be having a Noon Year's Eve Party for the littlest ones in your family. This party will include a story, crafts, music, dancing, and a countdown to noon (which simulates the countdown to midnight). Registration Registration is required for all children attending.",
-    "type": "one-time",
-    "startDate": "2026-12-30T11:00",
-    "endDate": "2026-12-30T12:00",
-    "venue": "Lorton Library",
-    "address": "9520 Richmond Hwy",
-    "city": "Lorton",
-    "coordinates": {
-      "lat": 38.7042,
-      "lng": -77.0922
-    },
-    "activityTypes": [
-      "educational",
-      "arts",
-      "music"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17796837",
-    "source": "library",
-    "lastUpdated": "2026-12-30"
-  },
-  {
-    "id": "lib-little-wiggles-storytime-chantilly--20261230",
-    "title": "Little Wiggles Storytime",
-    "description": "Registration required. resenter: Kyung Yoo Chantilly Meeting Room Chantilly Regional Library Have fun with stories, songs, fingerplays, lap bounces, books and social time for children from birth to 20 months!",
-    "type": "one-time",
-    "startDate": "2026-12-30T11:15",
-    "endDate": "2026-12-30T11:45",
-    "venue": "Chantilly Regional Library",
-    "address": "4000 Stringfellow Rd",
-    "city": "Chantilly",
-    "coordinates": {
-      "lat": 38.8953,
-      "lng": -77.4311
-    },
-    "activityTypes": [
-      "educational"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17289439",
-    "source": "library",
-    "lastUpdated": "2026-12-30"
-  },
-  {
-    "id": "lib-blue-sky-puppet-theatre-p-tysons-pim-20261230",
-    "title": "Blue Sky Puppet Theatre Presents: RUFUS!",
-    "description": "resenter: Blue Sky Puppet Theatre Tysons-Pimmit Meeting Room 1, Tysons-Pimmit Meeting Room 2 Tysons-Pimmit Regional Library Join Blue Sky Puppet Theatre and Tysons-Pimmit Regional Library for this special performance! This is an All Ages show - children under 12 should be accompanied by an adult. Seating is limited; tickets will be given out first-come, first-served starting 30 minutes before showtime. A lost and lonely dog finds friendship and learns about acceptance and inclusion. Rufus, a shy",
-    "type": "one-time",
-    "startDate": "2026-12-30T14:00",
-    "endDate": "2026-12-30T15:00",
+    "startDate": "2026-12-31T10:30",
+    "endDate": "2026-12-31T11:00",
     "venue": "Tysons-Pimmit Regional Library",
     "address": "7584 Leesburg Pike",
     "city": "Falls Church",
@@ -896,55 +804,147 @@
       "per": "free"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17939645",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17124945",
     "source": "library",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   {
-    "id": "lib-holidaze-science-kings-park-20261230",
-    "title": "Holidaze Science",
-    "description": "Kings Park Meeting Room Kings Park Library Mad Science will get everyone in the holiday spirit! From melting a snowman to witnessing an indoor fireworks display, this holiday show will amaze and captivate kids. Watch Mad Scientist use the magic of the season to turn water into instant snow. Use the science of air pressure to help Santa come down the chimney. Conclude by experimenting with the winter coldness of dry ice! No registration required. Co-Sponsored by Friends of the George Mason Region",
+    "id": "lib-toddlers-twos-storytime-a-herndon-fo-20261231",
+    "title": "Toddlers & Twos Storytime at Herndon Library",
+    "description": "Herndon Fortnightly Meeting Room Herndon Fortnightly Library Enjoy an early literacy storytime geared towards toddlers, with stories, songs and fingerplays. Ages 18-36 months with adult. No registration. Space is limited. Please arrive early. Late arrivals are not guaranteed admission. --- Tips for a Successful Storytime Sit, sing, & listen to stories together. The more you participate in storytime, the more children will participate, enjoy, and learn from storytime. Please be timely. Storytimes",
     "type": "one-time",
-    "startDate": "2026-12-30T14:00",
-    "endDate": "2026-12-30T15:00",
-    "venue": "Kings Park Library",
-    "address": "9000 Burke Lake Rd",
-    "city": "Burke",
+    "startDate": "2026-12-31T10:30",
+    "endDate": "2026-12-31T11:30",
+    "venue": "Herndon Fortnightly Library",
+    "address": "768 Center St",
+    "city": "Herndon",
     "coordinates": {
-      "lat": 38.8061,
-      "lng": -77.2803
+      "lat": 38.9697,
+      "lng": -77.3856
     },
     "activityTypes": [
       "educational"
     ],
     "ageRange": {
-      "min": 5,
-      "max": 12
+      "min": 0,
+      "max": 2
     },
     "cost": {
       "amount": 0,
       "per": "free"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17673653",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17155778",
     "source": "library",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   },
   {
-    "id": "lib-let-it-snow-winter-crafts-martha-was-20261230",
-    "title": "Let it Snow! Winter Crafts",
-    "description": "Martha Washington Meeting Room, Martha Washington Meeting Room 104B Martha Washington Library Join us for a craft extravaganza for snow lovers! We&rsquo;ll create winter crafts and design snowy scenes using a variety of materials. Bring your creative ideas! Family program. Best for Preschool and up. If you have questions about the appropriate age for a program, its content, or accommodations, please call the branch at 703-768-6700 (option 4).",
+    "id": "lib-bilingual-spanish-english-city-of-fa-20261231",
+    "title": "Bilingual (Spanish-English) \"Noon\" Year's Eve!",
+    "description": "Registration required. resenter: City of Fairfax Regional Library Staff City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library This will be a special story time -we will be celebrating \"Noon\" Year's Eve so the littles will enjoy bubbles, noisemakers, a craft and a countdown to noon! Ages 0 &ndash; 5 Esto ser&aacute; una hora del cuento especial - nosotros estaremos celebrando el A&ntilde;o Nuevo al mediod&iacute;a, Los peque&ntilde;os disfrutan de b",
     "type": "one-time",
-    "startDate": "2026-12-30T14:00",
-    "endDate": "2026-12-30T15:00",
-    "venue": "Martha Washington Library",
-    "address": "6614 Fort Hunt Rd",
-    "city": "Alexandria",
+    "startDate": "2026-12-31T11:00",
+    "endDate": "2026-12-31T12:15",
+    "venue": "City of Fairfax Regional Library",
+    "address": "10360 North St",
+    "city": "Fairfax",
     "coordinates": {
-      "lat": 38.7342,
-      "lng": -77.0578
+      "lat": 38.8462,
+      "lng": -77.3064
     },
     "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16683699",
+    "source": "library",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "lib-noon-year-s-eve-celebrati-richard-by-20261231",
+    "title": "Noon Year's Eve Celebration",
+    "description": "Registration required. Richard Byrd Meeting Room 1, Richard Byrd Meeting Room 2 Richard Byrd Library Can't stay up until midnight? Celebrate twelve hours early with music, games, crafts and a countdown to noon (instead of midnight). Suggested ages 3-9 with all family members welcome. Please register all children.",
+    "type": "one-time",
+    "startDate": "2026-12-31T11:30",
+    "endDate": "2026-12-31T12:15",
+    "venue": "Richard Byrd Library",
+    "address": "7250 Commerce St",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7736,
+      "lng": -77.1806
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18045596",
+    "source": "library",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "lib-new-year-s-countdown-at-s-sherwood-r-20261231",
+    "title": "New Year's Countdown at Sherwood!",
+    "description": "Sherwood Meeting Room Sherwood Regional Library Count down to 12:00 noon! Celebrate early with crafts and refreshments while supplies last. All ages welcome. No registration required.",
+    "type": "one-time",
+    "startDate": "2026-12-31T11:30",
+    "endDate": "2026-12-31T12:30",
+    "venue": "Sherwood Regional Library",
+    "address": "2501 Sherwood Hall Ln",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7483,
+      "lng": -77.0736
+    },
+    "activityTypes": [
+      "arts",
+      "music"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 2
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17618057",
+    "source": "library",
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "lib-celebrate-noon-year-s-eve-chantilly--20261231",
+    "title": "Celebrate Noon Year's Eve",
+    "description": "Registration required. resenter: MSD Chantilly Meeting Room, Chantilly Conference Room Chantilly Regional Library Ring in the New Year at Chantilly Regional Library with activities and crafts! This is a family program. Adult participation is required for children under the age of 8. Please register each child individually. Adults do not need to register.",
+    "type": "one-time",
+    "startDate": "2026-12-31T12:30",
+    "endDate": "2026-12-31T14:00",
+    "venue": "Chantilly Regional Library",
+    "address": "4000 Stringfellow Rd",
+    "city": "Chantilly",
+    "coordinates": {
+      "lat": 38.8953,
+      "lng": -77.4311
+    },
+    "activityTypes": [
+      "educational",
       "arts"
     ],
     "ageRange": {
@@ -956,68 +956,8 @@
       "per": "free"
     },
     "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17909037",
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17938094",
     "source": "library",
-    "lastUpdated": "2026-12-30"
-  },
-  {
-    "id": "lib-lego-in-the-library-richard-by-20261230",
-    "title": "LEGO in the Library!",
-    "description": "Richard Byrd Meeting Room 1, Richard Byrd Meeting Room 2 Richard Byrd Library Design your own awesome LEGO creations! All LEGOs are provided and stay at the library. No registration but space may be limited. Ages 5 - 12 with an adult.",
-    "type": "one-time",
-    "startDate": "2026-12-30T14:30",
-    "endDate": "2026-12-30T16:00",
-    "venue": "Richard Byrd Library",
-    "address": "7250 Commerce St",
-    "city": "Springfield",
-    "coordinates": {
-      "lat": 38.7736,
-      "lng": -77.1806
-    },
-    "activityTypes": [
-      "science"
-    ],
-    "ageRange": {
-      "min": 5,
-      "max": 12
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17119803",
-    "source": "library",
-    "lastUpdated": "2026-12-30"
-  },
-  {
-    "id": "lib-legos-in-the-library-kingstowne-20261230",
-    "title": "Legos in the Library",
-    "description": "Meeting Room (E103) Kingstowne Regional Library Drop-in after school and create and build with LEGO bricks. LEGOs provided by the library. Ages 5-12.",
-    "type": "one-time",
-    "startDate": "2026-12-30T17:00",
-    "endDate": "2026-12-30T18:00",
-    "venue": "Kingstowne Library",
-    "address": "6500 Landsdowne Centre",
-    "city": "Alexandria",
-    "coordinates": {
-      "lat": 38.7656,
-      "lng": -77.1336
-    },
-    "activityTypes": [
-      "science"
-    ],
-    "ageRange": {
-      "min": 5,
-      "max": 12
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16732026",
-    "source": "library",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2026-12-31"
   }
 ]

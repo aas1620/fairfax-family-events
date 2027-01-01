@@ -659,21 +659,21 @@
     "lastUpdated": "2026-01-15"
   },
   {
-    "id": "lib-holiday-card-exchange-reston-reg-20261231",
-    "title": "Holiday Card Exchange",
-    "description": "ll Day Event Presenter: Staff Reston Regional Library Throughout December, swap your unused holiday cards for new, festive designs! The display table is located near the front of the library. All ages.",
+    "id": "lib-children-s-display-case-kings-park-20270101",
+    "title": "Children's Display Case",
+    "description": "Registration required. ll Day Event Kings Park Library Display your favorite collection in one of our children's display cases! Whether its something you've collected--rocks, trading cards, figurines, rubber ducks--or something you've created--Lego builds, drawings, sculptures, photos--you can display your favorite things for two weeks in our display case for everyone to see!",
     "type": "one-time",
-    "startDate": "2026-12-31T00:00",
-    "endDate": "2026-12-31T23:59",
-    "venue": "Reston Regional Library",
-    "address": "11925 Bowman Towne Dr",
-    "city": "Reston",
+    "startDate": "2027-01-01T00:00",
+    "endDate": "2027-01-01T23:59",
+    "venue": "Kings Park Library",
+    "address": "9000 Burke Lake Rd",
+    "city": "Burke",
     "coordinates": {
-      "lat": 38.9592,
-      "lng": -77.3522
+      "lat": 38.8061,
+      "lng": -77.2803
     },
     "activityTypes": [
-      "arts"
+      "educational"
     ],
     "ageRange": {
       "min": 5,
@@ -683,57 +683,27 @@
       "amount": 0,
       "per": "free"
     },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17993427",
+    "exhaustionRating": 1,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17752296",
     "source": "library",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2027-01-01"
   },
   {
-    "id": "lib-merry-bright-scavenger-hu-reston-reg-20261231",
-    "title": "Merry & Bright Scavenger Hunt",
-    "description": "ll Day Event Presenter: Staff Reston Children's Department Reston Regional Library It may be cold outside, but Reston Regional Library is warm and full of cheer! Cozy creatures, all bundled up for the holidays, are making merry in Children's Section from December 1-31. Find 10 of them for a prize. Ages 0-13, with an adult.",
+    "id": "lib-youth-display-case-left-chantilly--20270101",
+    "title": "Youth Display Case-Left",
+    "description": "Registration required. ll Day Event Chantilly Regional Library Show Off Your Collection! Sign up for a Display Case at the Library Do you have a cool collection or a fun theme you'd love to share with others? Now&rsquo;s your chance! Whether it&rsquo;s something you've collected--rocks, trading cards, figurines, rubber ducks--or something you've created--Lego builds, drawings, sculptures, photos--you can display your favorite things for two weeks in our display case for everyone to see! This is ",
     "type": "one-time",
-    "startDate": "2026-12-31T00:00",
-    "endDate": "2026-12-31T23:59",
-    "venue": "Reston Regional Library",
-    "address": "11925 Bowman Towne Dr",
-    "city": "Reston",
+    "startDate": "2027-01-01T00:00",
+    "endDate": "2027-01-01T23:59",
+    "venue": "Chantilly Regional Library",
+    "address": "4000 Stringfellow Rd",
+    "city": "Chantilly",
     "coordinates": {
-      "lat": 38.9592,
-      "lng": -77.3522
+      "lat": 38.8953,
+      "lng": -77.4311
     },
     "activityTypes": [
-      "physical-play"
-    ],
-    "ageRange": {
-      "min": 0,
-      "max": 2
-    },
-    "cost": {
-      "amount": 0,
-      "per": "free"
-    },
-    "exhaustionRating": 4,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18024203",
-    "source": "library",
-    "lastUpdated": "2026-12-31"
-  },
-  {
-    "id": "lib-winter-train-scavenger-hu-herndon-fo-20261231",
-    "title": "Winter Train Scavenger Hunt",
-    "description": "Herndon Fortnightly Library Stop by the information desk for a fun train filled scavenger hunt!",
-    "type": "one-time",
-    "startDate": "2026-12-31T10:00",
-    "endDate": "2026-12-31T17:00",
-    "venue": "Herndon Fortnightly Library",
-    "address": "768 Center St",
-    "city": "Herndon",
-    "coordinates": {
-      "lat": 38.9697,
-      "lng": -77.3856
-    },
-    "activityTypes": [
-      "physical-play"
+      "arts"
     ],
     "ageRange": {
       "min": 3,
@@ -743,110 +713,1396 @@
       "amount": 0,
       "per": "free"
     },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17290400",
+    "source": "library",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "lib-youth-display-case-right-chantilly--20270101",
+    "title": "Youth Display Case-Right",
+    "description": "Registration required. ll Day Event Chantilly Regional Library Show Off Your Collection! Sign up for a Display Case at the Library Do you have a cool collection or a fun theme you'd love to share with others? Now&rsquo;s your chance! Whether it&rsquo;s something you've collected--rocks, trading cards, figurines, rubber ducks--or something you've created--Lego builds, drawings, sculptures, photos--you can display your favorite things for two weeks in our display case for everyone to see! This is ",
+    "type": "one-time",
+    "startDate": "2027-01-01T00:00",
+    "endDate": "2027-01-01T23:59",
+    "venue": "Chantilly Regional Library",
+    "address": "4000 Stringfellow Rd",
+    "city": "Chantilly",
+    "coordinates": {
+      "lat": 38.8953,
+      "lng": -77.4311
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 5
+    },
+    "cost": {
+      "amount": 0,
+      "per": "free"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17290477",
+    "source": "library",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "first-sunrise-hike-of-the-year-jan01",
+    "title": "First Sunrise Hike of the Year",
+    "description": "Take a hike with a naturalist in the early morning to view the…",
+    "type": "one-time",
+    "startDate": "2027-01-01T06:30:00",
+    "endDate": "2027-01-01T08:00:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
     "exhaustionRating": 4,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17927480",
-    "source": "library",
-    "lastUpdated": "2026-12-31"
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/first-sunrise-hike/010127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
   },
   {
-    "id": "lib-baby-lapsit-storytime-thomas-jef-20261231",
-    "title": "Baby Lapsit Storytime",
-    "description": "Thomas Jefferson Meeting Room 1, Thomas Jefferson Meeting Room 2 Thomas Jefferson Library Bond with your baby through songs, movement, and storytelling! Baby Lapsit Storytime is designed for the youngest learners - bounce along to fun songs, stories, and fingerplays all while building an early literacy foundation. Tickets will be available on a first-come-first-served basis beginning at 10:15 AM. Ages 0-18 months with adult.",
+    "id": "first-hike-of-the-year-jan01",
+    "title": "First Hike of the Year",
+    "description": "Start the new year with a naturalist-led hike around the lake. All…",
     "type": "one-time",
-    "startDate": "2026-12-31T10:30",
-    "endDate": "2026-12-31T11:00",
-    "venue": "Thomas Jefferson Library",
-    "address": "7415 Arlington Blvd",
-    "city": "Falls Church",
+    "startDate": "2027-01-01T13:00:00",
+    "endDate": "2027-01-01T14:30:00",
+    "venue": "Lake Fairfax Park",
+    "address": "1400 Lake Fairfax Dr",
+    "city": "Reston",
     "coordinates": {
-      "lat": 38.8658,
-      "lng": -77.1911
+      "lat": 38.9614,
+      "lng": -77.3419
+    },
+    "activityTypes": [
+      "science",
+      "arts",
+      "adventure",
+      "seasonal"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-fairfax/first-hike-year/010127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "hot-cocoa-wetland-night-hike-jan01",
+    "title": "Hot Cocoa Wetland Night Hike",
+    "description": "Sip hot cocoa and join a naturalist for a special winter wonder…",
+    "type": "one-time",
+    "startDate": "2027-01-01T16:00:00",
+    "endDate": "2027-01-01T17:30:00",
+    "venue": "Huntley Meadows Park",
+    "address": "3701 Lockheed Blvd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7567,
+      "lng": -77.0989
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/hot-cocoa-wetland-night-hike/010127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "first-sunset-hike-of-the-year-jan01",
+    "title": "First Sunset Hike of the Year",
+    "description": "Take a hike with a naturalist in the evening to view the stunning…",
+    "type": "one-time",
+    "startDate": "2027-01-01T16:00:00",
+    "endDate": "2027-01-01T17:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/first-sunset-hike/010127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "to-build-a-fire-jan02",
+    "title": "To Build a Fire",
+    "description": "Learn the science and art of building a fire and then test your skill…",
+    "type": "one-time",
+    "startDate": "2027-01-02T11:00:00",
+    "endDate": "2027-01-02T12:30:00",
+    "venue": "Riverbend Park",
+    "address": "8700 Potomac Hills St",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 39.0178,
+      "lng": -77.2447
+    },
+    "activityTypes": [
+      "science",
+      "arts",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/to-build-fire/010227",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "going-green-workshop-regenerat-jan02",
+    "title": "Going Green Workshop - Regenerative Agriculture",
+    "description": "Explore the 5 parameters of what makes a food system truly green and…",
+    "type": "one-time",
+    "startDate": "2027-01-02T13:00:00",
+    "endDate": "2027-01-02T14:30:00",
+    "venue": "Riverbend Park",
+    "address": "8700 Potomac Hills St",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 39.0178,
+      "lng": -77.2447
     },
     "activityTypes": [
       "educational"
     ],
     "ageRange": {
-      "min": 0,
-      "max": 2
+      "min": 14,
+      "max": 99
     },
     "cost": {
-      "amount": 0,
-      "per": "free"
+      "amount": 8,
+      "per": "person"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17135653",
-    "source": "library",
-    "lastUpdated": "2026-12-31"
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/going-green-workshop/010227",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
   },
   {
-    "id": "lib-toddlin-time-at-tysons-tysons-pim-20261231",
-    "title": "Toddlin' Time at Tysons",
-    "description": "Tysons-Pimmit Regional Library Join us for stories and songs as your child moves and grooves with other toddlers. Build an early literacy foundation while enjoying time together in your lap. Meets in person at Tysons Pimmit Library. Space limited to 35 toddlers with one caregiver each. No registration. Entrance tickets are provided first come, first served at the Information Desk 30 minutes before the program begins. For toddlers ages 1.5 to 3 years (walkers).",
+    "id": "campfire-saturdays-stargazing-jan02",
+    "title": "Campfire Saturdays - Stargazing",
+    "description": "Enjoy an evening in the woods and learn about the constellations,…",
     "type": "one-time",
-    "startDate": "2026-12-31T10:30",
-    "endDate": "2026-12-31T11:00",
-    "venue": "Tysons-Pimmit Regional Library",
-    "address": "7584 Leesburg Pike",
-    "city": "Falls Church",
+    "startDate": "2027-01-02T17:00:00",
+    "endDate": "2027-01-02T18:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
     "coordinates": {
-      "lat": 38.9044,
-      "lng": -77.2069
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "science",
+      "adventure",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/campfire-saturdays-stargazing/010227",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "flying-squirrel-campfire-jan03",
+    "title": "Flying Squirrel Campfire",
+    "description": "Enjoy an evening around the campfire, toasting marshmallows over the…",
+    "type": "one-time",
+    "startDate": "2027-01-03T19:00:00",
+    "endDate": "2027-01-03T20:30:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/flying-squirrel-campfire/010327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "2027-pinecrest-winter-trackman-jan04",
+    "title": "2027 Pinecrest Winter Trackman League",
+    "description": "It's our 3rd Annual Trackman league! Golfers play four, 9-hole rounds at…",
+    "type": "one-time",
+    "startDate": "2027-01-04T07:00:00",
+    "endDate": "2027-01-04T08:30:00",
+    "venue": "Twin Lakes Golf Course",
+    "address": "6201 Union Mill Rd",
+    "city": "Clifton",
+    "coordinates": {
+      "lat": 38.8078,
+      "lng": -77.4311
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/golf/pinecrest/winter-trackman-league/010427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "introduction-to-telescopes-jan05",
+    "title": "Introduction to Telescopes",
+    "description": "For those who are new to using a telescope or contemplating…",
+    "type": "one-time",
+    "startDate": "2027-01-05T19:30:00",
+    "endDate": "2027-01-05T21:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
     },
     "activityTypes": [
       "educational"
     ],
     "ageRange": {
-      "min": 0,
-      "max": 2
+      "min": 8,
+      "max": 99
     },
     "cost": {
-      "amount": 0,
-      "per": "free"
+      "amount": 8,
+      "per": "person"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17124945",
-    "source": "library",
-    "lastUpdated": "2026-12-31"
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/introduction-telescopes/010527",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
   },
   {
-    "id": "lib-toddlers-twos-storytime-a-herndon-fo-20261231",
-    "title": "Toddlers & Twos Storytime at Herndon Library",
-    "description": "Herndon Fortnightly Meeting Room Herndon Fortnightly Library Enjoy an early literacy storytime geared towards toddlers, with stories, songs and fingerplays. Ages 18-36 months with adult. No registration. Space is limited. Please arrive early. Late arrivals are not guaranteed admission. --- Tips for a Successful Storytime Sit, sing, & listen to stories together. The more you participate in storytime, the more children will participate, enjoy, and learn from storytime. Please be timely. Storytimes",
+    "id": "wildschool-wednesdays-for-home-jan06",
+    "title": "Wildschool Wednesdays for Homeschoolers",
+    "description": "A weekly homeschool drop-in for kids. Each Wednesday afternoon…",
     "type": "one-time",
-    "startDate": "2026-12-31T10:30",
-    "endDate": "2026-12-31T11:30",
-    "venue": "Herndon Fortnightly Library",
-    "address": "768 Center St",
+    "startDate": "2027-01-06T13:00:00",
+    "endDate": "2027-01-06T14:30:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 12
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/wildschool-wednesdays-homeschoolers/010627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "exploring-exoplanets-unveiling-jan07",
+    "title": "Exploring Exoplanets - Unveiling New Worlds",
+    "description": "Explore planets orbiting distant stars and learn how scientists find…",
+    "type": "one-time",
+    "startDate": "2027-01-07T18:30:00",
+    "endDate": "2027-01-07T20:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "science",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/exploring-exoplanets/010727",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "family-fun-fridays-jan08",
+    "title": "Family Fun Fridays",
+    "description": "Come stay and play at our Nature Center on select Fridays of every…",
+    "type": "one-time",
+    "startDate": "2027-01-08T12:00:00",
+    "endDate": "2027-01-08T13:30:00",
+    "venue": "Riverbend Park",
+    "address": "8700 Potomac Hills St",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 39.0178,
+      "lng": -77.2447
+    },
+    "activityTypes": [
+      "nature",
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/family-fun-fridays/010827",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "winter-bird-walk-jan09",
+    "title": "Winter Bird Walk",
+    "description": "Take a hike through the woods with a naturalist to listen and look…",
+    "type": "one-time",
+    "startDate": "2027-01-09T10:00:00",
+    "endDate": "2027-01-09T11:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/winter-bird-walk/010927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "poetry-in-nature-sketch-hike-jan09",
+    "title": "Poetry in Nature Sketch Hike",
+    "description": "Come enjoy a little creative time in the wild through poetry and…",
+    "type": "one-time",
+    "startDate": "2027-01-09T10:00:00",
+    "endDate": "2027-01-09T11:30:00",
+    "venue": "Huntley Meadows Park",
+    "address": "3701 Lockheed Blvd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7567,
+      "lng": -77.0989
+    },
+    "activityTypes": [
+      "nature",
+      "arts",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 10,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/poetry-nature-sketch-hike/010927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "tasting-teas-for-winter-health-jan09",
+    "title": "Tasting - Teas for Winter Health",
+    "description": "A steaming cup of tea offers warmth, comfort and health benefits…",
+    "type": "one-time",
+    "startDate": "2027-01-09T10:00:00",
+    "endDate": "2027-01-09T11:30:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 18,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/tasting-teas-winter-health/010927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "needle-felting-workshop-jan09",
+    "title": "Needle Felting Workshop",
+    "description": "Learn needle felting basics and make a project to take home.…",
+    "type": "one-time",
+    "startDate": "2027-01-09T12:30:00",
+    "endDate": "2027-01-09T14:00:00",
+    "venue": "Colvin Run Mill",
+    "address": "10017 Colvin Run Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9378,
+      "lng": -77.2442
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 12,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/needle-felting-workshop/010927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "forgotten-treasure-the-america-jan09",
+    "title": "Forgotten Treasure - The American Chestnut",
+    "description": "Delve into the history of the American Chestnut and learn about…",
+    "type": "one-time",
+    "startDate": "2027-01-09T13:00:00",
+    "endDate": "2027-01-09T14:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "history",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/forgotten-treasure-american-chestnut/010927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "animals-of-the-night-campfire-jan09",
+    "title": "Animals of the Night Campfire",
+    "description": "Join a naturalist to discover the secret lives of nocturnal animals…",
+    "type": "one-time",
+    "startDate": "2027-01-09T15:00:00",
+    "endDate": "2027-01-09T16:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/animals-night-campfire/010927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "campfire-saturdays-stargazing-jan09",
+    "title": "Campfire Saturdays - Stargazing",
+    "description": "Enjoy an evening in the woods and learn about the constellations,…",
+    "type": "one-time",
+    "startDate": "2027-01-09T15:45:00",
+    "endDate": "2027-01-09T17:15:00",
+    "venue": "Lake Fairfax Park",
+    "address": "1400 Lake Fairfax Dr",
+    "city": "Reston",
+    "coordinates": {
+      "lat": 38.9614,
+      "lng": -77.3419
+    },
+    "activityTypes": [
+      "science",
+      "adventure",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-fairfax/campfire-fridays-stargazing/010927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "boardwalk-astronomy-jan09",
+    "title": "Boardwalk Astronomy",
+    "description": "Join a park naturalist as they take you on a tour of constellations,…",
+    "type": "one-time",
+    "startDate": "2027-01-09T19:00:00",
+    "endDate": "2027-01-09T20:30:00",
+    "venue": "Huntley Meadows Park",
+    "address": "3701 Lockheed Blvd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7567,
+      "lng": -77.0989
+    },
+    "activityTypes": [
+      "science",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/boardwalk-astronomy/010927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "tracks-scat-and-mystery-hike-jan10",
+    "title": "Tracks, Scat and Mystery Hike",
+    "description": "Winter is when the forest tells its secrets. Fresh snow, soft mud and…",
+    "type": "one-time",
+    "startDate": "2027-01-10T09:30:00",
+    "endDate": "2027-01-10T11:00:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/tracks-scat-mystery-hike/011027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "feeding-day-jan10",
+    "title": "Feeding Day",
+    "description": "Join a naturalist as they demonstrate how to feed our site display…",
+    "type": "one-time",
+    "startDate": "2027-01-10T10:00:00",
+    "endDate": "2027-01-10T11:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 13
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/feeding-day/011027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "snowflake-family-tea-party-jan10",
+    "title": "Snowflake Family Tea Party",
+    "description": "Bring your child to the mill and celebrate winter with this snowflake…",
+    "type": "one-time",
+    "startDate": "2027-01-10T13:00:00",
+    "endDate": "2027-01-10T14:30:00",
+    "venue": "Colvin Run Mill",
+    "address": "10017 Colvin Run Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9378,
+      "lng": -77.2442
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/snowflake-family-tea-party/011027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "animal-pajama-party-jan10",
+    "title": "Animal Pajama Party",
+    "description": "Put on your pajamas and come to the nature center to hear bedtime…",
+    "type": "one-time",
+    "startDate": "2027-01-10T18:30:00",
+    "endDate": "2027-01-10T20:00:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "nature",
+      "arts"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 7
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/animal-pajama-party/011027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "astronomy-listening-to-the-uni-jan11",
+    "title": "Astronomy-Listening to the Universe",
+    "description": "Join the adventure to understand cosmic noise and what it tells us…",
+    "type": "one-time",
+    "startDate": "2027-01-11T19:30:00",
+    "endDate": "2027-01-11T21:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "science",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/astronomy-listening-universe/011127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "roundup-playtime-jan12",
+    "title": "Roundup Playtime",
+    "description": "Enjoy 2 hours of unstructured themed play time to meet new friends…",
+    "type": "one-time",
+    "startDate": "2027-01-12T10:00:00",
+    "endDate": "2027-01-12T11:30:00",
+    "venue": "Frying Pan Farm Park",
+    "address": "2709 West Ox Rd",
     "city": "Herndon",
     "coordinates": {
-      "lat": 38.9697,
-      "lng": -77.3856
+      "lat": 38.9289,
+      "lng": -77.3506
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 1,
+      "max": 6
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/roundup-playtime/011227",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "winter-botanical-book-club-jan13",
+    "title": "Winter Botanical Book Club",
+    "description": "Each season features a thoughtfully chosen novel with botanical or…",
+    "type": "one-time",
+    "startDate": "2027-01-13T10:00:00",
+    "endDate": "2027-01-13T11:30:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
     },
     "activityTypes": [
       "educational"
     ],
     "ageRange": {
-      "min": 0,
-      "max": 2
+      "min": 14,
+      "max": 99
     },
     "cost": {
-      "amount": 0,
-      "per": "free"
+      "amount": 8,
+      "per": "person"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17155778",
-    "source": "library",
-    "lastUpdated": "2026-12-31"
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/winter-botanical-book-club/011327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
   },
   {
-    "id": "lib-bilingual-spanish-english-city-of-fa-20261231",
-    "title": "Bilingual (Spanish-English) \"Noon\" Year's Eve!",
-    "description": "Registration required. resenter: City of Fairfax Regional Library Staff City of Fairfax Meeting Room 101A, City of Fairfax Meeting Room 101B City of Fairfax Regional Library This will be a special story time -we will be celebrating \"Noon\" Year's Eve so the littles will enjoy bubbles, noisemakers, a craft and a countdown to noon! Ages 0 &ndash; 5 Esto ser&aacute; una hora del cuento especial - nosotros estaremos celebrando el A&ntilde;o Nuevo al mediod&iacute;a, Los peque&ntilde;os disfrutan de b",
+    "id": "wildschool-wednesdays-for-home-jan13",
+    "title": "Wildschool Wednesdays for Homeschoolers",
+    "description": "A weekly homeschool drop-in for kids. Each Wednesday afternoon…",
     "type": "one-time",
-    "startDate": "2026-12-31T11:00",
-    "endDate": "2026-12-31T12:15",
-    "venue": "City of Fairfax Regional Library",
-    "address": "10360 North St",
+    "startDate": "2027-01-13T13:00:00",
+    "endDate": "2027-01-13T14:30:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 12
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/wildschool-wednesdays-homeschoolers/011327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "nature-storytelling-jan13",
+    "title": "Nature Storytelling",
+    "description": "Explore the parks through books. Hear a story, enjoy nature…",
+    "type": "one-time",
+    "startDate": "2027-01-13T14:30:00",
+    "endDate": "2027-01-13T16:00:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 6
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/nature-storytelling/011327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "night-at-the-nature-center-jan13",
+    "title": "Night at the Nature Center",
+    "description": "Step into the park after dark and discover what comes alive when the…",
+    "type": "one-time",
+    "startDate": "2027-01-13T17:00:00",
+    "endDate": "2027-01-13T18:30:00",
+    "venue": "Hidden Pond Nature Center",
+    "address": "8511 Greeley Blvd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7867,
+      "lng": -77.2267
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/night-nature-center/011327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "introduction-to-astronomy-jan14",
+    "title": "Introduction to Astronomy",
+    "description": "This course provides a general introduction to some fundamentals of…",
+    "type": "one-time",
+    "startDate": "2027-01-14T18:30:00",
+    "endDate": "2027-01-14T20:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "science"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/introduction-telescopes/011427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "campfire-fridays-jan15",
+    "title": "Campfire Fridays",
+    "description": "Join us for an evening campfire the whole family can enjoy. Explore…",
+    "type": "one-time",
+    "startDate": "2027-01-15T18:00:00",
+    "endDate": "2027-01-15T19:30:00",
+    "venue": "Hidden Pond Nature Center",
+    "address": "8511 Greeley Blvd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7867,
+      "lng": -77.2267
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/campfire-fridays/011527",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "winter-bird-walk-jan16",
+    "title": "Winter Bird Walk",
+    "description": "Take a hike through the woods with a naturalist to listen and look…",
+    "type": "one-time",
+    "startDate": "2027-01-16T09:00:00",
+    "endDate": "2027-01-16T10:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/winter-bird-walk/011627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "foraging-for-wild-edibles-jan16",
+    "title": "Foraging for Wild Edibles",
+    "description": "With every season there are different blooms, leaves, roots, seeds…",
+    "type": "one-time",
+    "startDate": "2027-01-16T10:00:00",
+    "endDate": "2027-01-16T11:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 9,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/foraging-wild-edibles/011627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "forage-among-the-trees-jan16",
+    "title": "Forage Among the Trees",
+    "description": "Step into the quiet beauty of the forest and discover the trees that…",
+    "type": "one-time",
+    "startDate": "2027-01-16T13:00:00",
+    "endDate": "2027-01-16T14:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 10,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/forage-among-trees/011627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "astronomy-festival-jan16",
+    "title": "Astronomy Festival",
+    "description": "Look to the winter sky at Turner Farm Park with astronomy programs…",
+    "type": "one-time",
+    "startDate": "2027-01-16T17:00:00",
+    "endDate": "2027-01-16T18:30:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "science"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/astronomy-festival/011627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "family-skate-and-dance-dr-mart-jan16",
+    "title": "Family Skate and Dance: Dr. Martin Luther King Jr.",
+    "description": "Celebrate the life and legacy of Dr. Martin Luther King Jr. at Franconia Rec…",
+    "type": "one-time",
+    "startDate": "2027-01-16T18:00:00",
+    "endDate": "2027-01-16T19:30:00",
+    "venue": "Reccenter",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/reccenter/franconia/family-skate-night-mlk",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "all-about-owls-campfire-jan16",
+    "title": "All About Owls Campfire",
+    "description": "Barred owls inhabit our stream valley parks. Learn to identify these…",
+    "type": "one-time",
+    "startDate": "2027-01-16T18:30:00",
+    "endDate": "2027-01-16T20:00:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "nature",
+      "adventure",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/all-about-owls-campfire/011627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "triassic-park-jan17",
+    "title": "Triassic Park",
+    "description": "Travel back in time to the triassic period during this season's…",
+    "type": "one-time",
+    "startDate": "2027-01-17T10:00:00",
+    "endDate": "2027-01-17T11:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 12,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/triassic-park/011727",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "barking-up-the-right-tree-jan17",
+    "title": "Barking up the Right Tree",
+    "description": "See the forest with new eyes by taking a winter walk with a…",
+    "type": "one-time",
+    "startDate": "2027-01-17T13:00:00",
+    "endDate": "2027-01-17T14:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 9,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/barking-up-right-tree/011727",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "winter-survival-101-fire-shelt-jan17",
+    "title": "Winter Survival 101 - Fire, Shelter and Signals",
+    "description": "Learn to build a fire without matches, construct a debris shelter,…",
+    "type": "one-time",
+    "startDate": "2027-01-17T13:00:00",
+    "endDate": "2027-01-17T14:30:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 10,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/winter-survival-fire-shelter-signals/011627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "animal-olympics-how-wildlife-b-jan18",
+    "title": "Animal Olympics - How Wildlife Beats the Cold",
+    "description": "Race like a fox, hibernate like a bear, hunt like an owl and store…",
+    "type": "one-time",
+    "startDate": "2027-01-18T10:00:00",
+    "endDate": "2027-01-18T11:30:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 12
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/animal-olympics/011827",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "looking-at-the-moon-jan18",
+    "title": "Looking at the Moon",
+    "description": "This program covers basic information about the Earth's natural…",
+    "type": "one-time",
+    "startDate": "2027-01-18T19:00:00",
+    "endDate": "2027-01-18T20:30:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "arts"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/looking-at-moon/011827",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "join-our-team-lifeguard-open-h-jan20",
+    "title": "Join Our Team: Lifeguard Open Hire Event",
+    "description": "Location:All Nine FCPA Rec Centers! Audrey Moore Rec Center Cub Run Rec…",
+    "type": "one-time",
+    "startDate": "2027-01-20T17:30:00",
+    "endDate": "2027-01-20T19:00:00",
+    "venue": "Reccenter",
+    "address": "Fairfax County",
     "city": "Fairfax",
     "coordinates": {
       "lat": 38.8462,
@@ -857,107 +2113,1081 @@
     ],
     "ageRange": {
       "min": 0,
-      "max": 2
+      "max": 99
     },
     "cost": {
-      "amount": 0,
-      "per": "free"
+      "amount": 8,
+      "per": "person"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/16683699",
-    "source": "library",
-    "lastUpdated": "2026-12-31"
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/reccenter/lifeguard-open-hire/012027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
   },
   {
-    "id": "lib-noon-year-s-eve-celebrati-richard-by-20261231",
-    "title": "Noon Year's Eve Celebration",
-    "description": "Registration required. Richard Byrd Meeting Room 1, Richard Byrd Meeting Room 2 Richard Byrd Library Can't stay up until midnight? Celebrate twelve hours early with music, games, crafts and a countdown to noon (instead of midnight). Suggested ages 3-9 with all family members welcome. Please register all children.",
+    "id": "beginning-soap-carving-jan20",
+    "title": "Beginning Soap Carving",
+    "description": "Northern Virginia Carvers present beginning soap carving. Enjoy an…",
     "type": "one-time",
-    "startDate": "2026-12-31T11:30",
-    "endDate": "2026-12-31T12:15",
-    "venue": "Richard Byrd Library",
-    "address": "7250 Commerce St",
-    "city": "Springfield",
+    "startDate": "2027-01-20T18:30:00",
+    "endDate": "2027-01-20T20:00:00",
+    "venue": "Colvin Run Mill",
+    "address": "10017 Colvin Run Rd",
+    "city": "Great Falls",
     "coordinates": {
-      "lat": 38.7736,
-      "lng": -77.1806
+      "lat": 38.9378,
+      "lng": -77.2442
     },
     "activityTypes": [
       "educational"
     ],
     "ageRange": {
-      "min": 0,
-      "max": 2
+      "min": 8,
+      "max": 99
     },
     "cost": {
-      "amount": 0,
-      "per": "free"
+      "amount": 8,
+      "per": "person"
     },
     "exhaustionRating": 1,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/18045596",
-    "source": "library",
-    "lastUpdated": "2026-12-31"
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/colvin-run-mill/beginning-soap-carving/012027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
   },
   {
-    "id": "lib-new-year-s-countdown-at-s-sherwood-r-20261231",
-    "title": "New Year's Countdown at Sherwood!",
-    "description": "Sherwood Meeting Room Sherwood Regional Library Count down to 12:00 noon! Celebrate early with crafts and refreshments while supplies last. All ages welcome. No registration required.",
+    "id": "poetry-workshop-winter-reflect-jan21",
+    "title": "Poetry Workshop - Winter Reflections",
+    "description": "Celebrate and reflect on the quiet beauty of winter through poetry.…",
     "type": "one-time",
-    "startDate": "2026-12-31T11:30",
-    "endDate": "2026-12-31T12:30",
-    "venue": "Sherwood Regional Library",
-    "address": "2501 Sherwood Hall Ln",
+    "startDate": "2027-01-21T13:30:00",
+    "endDate": "2027-01-21T15:00:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
     "city": "Alexandria",
     "coordinates": {
-      "lat": 38.7483,
-      "lng": -77.0736
+      "lat": 38.7874,
+      "lng": -77.1153
     },
     "activityTypes": [
-      "arts",
-      "music"
+      "educational"
+    ],
+    "ageRange": {
+      "min": 16,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/poetry-workshop-winter-reflections/012127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "night-sky-tour-at-the-roll-top-jan21",
+    "title": "Night Sky Tour at the Roll-Top Observatory",
+    "description": "Take a tour of planets, constellations, stars, nebulas and galaxies…",
+    "type": "one-time",
+    "startDate": "2027-01-21T18:30:00",
+    "endDate": "2027-01-21T20:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "science"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/night-sky-tour/012127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "family-fun-fridays-jan22",
+    "title": "Family Fun Fridays",
+    "description": "Come stay and play at our Nature Center on select Fridays of every…",
+    "type": "one-time",
+    "startDate": "2027-01-22T12:00:00",
+    "endDate": "2027-01-22T13:30:00",
+    "venue": "Riverbend Park",
+    "address": "8700 Potomac Hills St",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 39.0178,
+      "lng": -77.2447
+    },
+    "activityTypes": [
+      "nature",
+      "physical-play"
     ],
     "ageRange": {
       "min": 0,
-      "max": 2
+      "max": 99
     },
     "cost": {
-      "amount": 0,
-      "per": "free"
+      "amount": 8,
+      "per": "person"
     },
-    "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17618057",
-    "source": "library",
-    "lastUpdated": "2026-12-31"
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/family-fun-fridays/012227",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
   },
   {
-    "id": "lib-celebrate-noon-year-s-eve-chantilly--20261231",
-    "title": "Celebrate Noon Year's Eve",
-    "description": "Registration required. resenter: MSD Chantilly Meeting Room, Chantilly Conference Room Chantilly Regional Library Ring in the New Year at Chantilly Regional Library with activities and crafts! This is a family program. Adult participation is required for children under the age of 8. Please register each child individually. Adults do not need to register.",
+    "id": "full-moon-nature-hike-and-camp-jan22",
+    "title": "Full Moon Nature Hike and Campfire",
+    "description": "Enjoy nature's tranquil beauty and the night sky under a full moon.…",
     "type": "one-time",
-    "startDate": "2026-12-31T12:30",
-    "endDate": "2026-12-31T14:00",
-    "venue": "Chantilly Regional Library",
-    "address": "4000 Stringfellow Rd",
-    "city": "Chantilly",
+    "startDate": "2027-01-22T18:00:00",
+    "endDate": "2027-01-22T19:30:00",
+    "venue": "Riverbend Park",
+    "address": "8700 Potomac Hills St",
+    "city": "Great Falls",
     "coordinates": {
-      "lat": 38.8953,
-      "lng": -77.4311
+      "lat": 39.0178,
+      "lng": -77.2447
     },
     "activityTypes": [
-      "educational",
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/riverbend/full-moon-nature-hike-campfire/012227",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "birds-and-beans-jan23",
+    "title": "Birds and Beans",
+    "description": "Enjoy a hot cup of coffee while you hike with a naturalist and look…",
+    "type": "one-time",
+    "startDate": "2027-01-23T10:00:00",
+    "endDate": "2027-01-23T11:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/birds-beans/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "garden-talk-rework-your-garden-jan23",
+    "title": "Garden Talk - Rework Your Garden",
+    "description": "Refresh and reimagine your garden with guidance from an Extension…",
+    "type": "one-time",
+    "startDate": "2027-01-23T10:30:00",
+    "endDate": "2027-01-23T12:00:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 16,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/garden-talk-rework/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "animal-tea-party-jan23",
+    "title": "Animal Tea Party",
+    "description": "Join us for a cozy tea party on the farm. Bring your favorite…",
+    "type": "one-time",
+    "startDate": "2027-01-23T11:00:00",
+    "endDate": "2027-01-23T12:30:00",
+    "venue": "Frying Pan Farm Park",
+    "address": "2709 West Ox Rd",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9289,
+      "lng": -77.3506
+    },
+    "activityTypes": [
+      "nature",
+      "arts"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 7
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/animal-tea-party/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "cozy-creations-and-wellness-wo-jan23",
+    "title": "Cozy Creations and Wellness Workshop",
+    "description": "Learn to crochet a set of coasters and discover essential self-care…",
+    "type": "one-time",
+    "startDate": "2027-01-23T12:00:00",
+    "endDate": "2027-01-23T13:30:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 14,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/cozy-creations-wellness-workshop/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "winter-survival-workshop-jan23",
+    "title": "Winter Survival Workshop",
+    "description": "Participants will learn about different outdoor survival skills such…",
+    "type": "one-time",
+    "startDate": "2027-01-23T13:00:00",
+    "endDate": "2027-01-23T14:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "arts",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 12,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 2,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/winter-survival-workshop/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "skiing-penguins-and-snowman-fu-jan23",
+    "title": "Skiing Penguins and Snowman Fun",
+    "description": "Create fun crafts and activities. Build and race penguins and create…",
+    "type": "one-time",
+    "startDate": "2027-01-23T13:00:00",
+    "endDate": "2027-01-23T14:30:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
       "arts"
     ],
     "ageRange": {
       "min": 3,
-      "max": 5
+      "max": 9
     },
     "cost": {
-      "amount": 0,
-      "per": "free"
+      "amount": 8,
+      "per": "person"
     },
     "exhaustionRating": 2,
-    "sourceUrl": "https://librarycalendar.fairfaxcounty.gov/event/17938094",
-    "source": "library",
-    "lastUpdated": "2026-12-31"
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/skiing-penguins-snowman-fun/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "making-ice-and-ice-cream-at-wa-jan23",
+    "title": "Making Ice and Ice Cream at Walney",
+    "description": "Crank ice cream and try using ice tongs, as you discover how ice was…",
+    "type": "one-time",
+    "startDate": "2027-01-23T13:00:00",
+    "endDate": "2027-01-23T14:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/making-ice-cream-walney/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "hot-cocoa-wetland-night-hike-jan23",
+    "title": "Hot Cocoa Wetland Night Hike",
+    "description": "Sip hot cocoa and join a naturalist for a special winter wonder…",
+    "type": "one-time",
+    "startDate": "2027-01-23T16:00:00",
+    "endDate": "2027-01-23T17:30:00",
+    "venue": "Huntley Meadows Park",
+    "address": "3701 Lockheed Blvd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7567,
+      "lng": -77.0989
+    },
+    "activityTypes": [
+      "nature",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/hot-cocoa-wetland-night-hike/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "campfire-saturdays-stargazing-jan23",
+    "title": "Campfire Saturdays - Stargazing",
+    "description": "Enjoy an evening in the woods and learn about the constellations,…",
+    "type": "one-time",
+    "startDate": "2027-01-23T16:45:00",
+    "endDate": "2027-01-23T18:15:00",
+    "venue": "Lake Fairfax Park",
+    "address": "1400 Lake Fairfax Dr",
+    "city": "Reston",
+    "coordinates": {
+      "lat": 38.9614,
+      "lng": -77.3419
+    },
+    "activityTypes": [
+      "science",
+      "adventure",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-fairfax/campfire-saturdays-stargazing/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "lake-accotink-after-dark-lante-jan23",
+    "title": "Lake Accotink After Dark - Lantern and Lore",
+    "description": "As the sun sets over Lake Accotink, grab a lantern and join a…",
+    "type": "one-time",
+    "startDate": "2027-01-23T17:30:00",
+    "endDate": "2027-01-23T19:00:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/after-dark-lantern-lore/012327",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "winter-lecture-the-rose-geek-jan24",
+    "title": "Winter Lecture - The Rose Geek",
+    "description": "Join Kimberley Dean, better known as The Rose Geek, a Master…",
+    "type": "one-time",
+    "startDate": "2027-01-24T13:30:00",
+    "endDate": "2027-01-24T15:00:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 16,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/winter-lecture-rose-geek/012427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "winter-engineering-challenge-jan24",
+    "title": "Winter Engineering Challenge",
+    "description": "Celebrate the cold with an engineering challenge with a seasonal…",
+    "type": "one-time",
+    "startDate": "2027-01-24T14:00:00",
+    "endDate": "2027-01-24T15:30:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "seasonal"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 10
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/winter-engineering-challenge/012427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "owl-prowl-jan24",
+    "title": "Owl Prowl",
+    "description": "Discover the amazing world of owls. Learn about their unique…",
+    "type": "one-time",
+    "startDate": "2027-01-24T18:00:00",
+    "endDate": "2027-01-24T19:30:00",
+    "venue": "Hidden Pond Nature Center",
+    "address": "8511 Greeley Blvd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7867,
+      "lng": -77.2267
+    },
+    "activityTypes": [
+      "nature",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 5,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/owl-prowl/012427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "mysterious-space-jan24",
+    "title": "Mysterious Space",
+    "description": "Chase away Winter boredom by going on an interactive space adventure…",
+    "type": "one-time",
+    "startDate": "2027-01-24T18:30:00",
+    "endDate": "2027-01-24T20:00:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "science",
+      "adventure",
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 7,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/mysterious-space/012427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "introduction-to-telescopes-jan25",
+    "title": "Introduction to Telescopes",
+    "description": "For those who are new to using a telescope or contemplating…",
+    "type": "one-time",
+    "startDate": "2027-01-25T19:30:00",
+    "endDate": "2027-01-25T21:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/introduction-telescopes/012527",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "roundup-playtime-jan27",
+    "title": "Roundup Playtime",
+    "description": "Enjoy 2 hours of unstructured themed play time to meet new friends…",
+    "type": "one-time",
+    "startDate": "2027-01-27T10:00:00",
+    "endDate": "2027-01-27T11:30:00",
+    "venue": "Frying Pan Farm Park",
+    "address": "2709 West Ox Rd",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9289,
+      "lng": -77.3506
+    },
+    "activityTypes": [
+      "physical-play"
+    ],
+    "ageRange": {
+      "min": 1,
+      "max": 6
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/roundup-playtime/012627",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "wildschool-wednesdays-for-home-jan27",
+    "title": "Wildschool Wednesdays for Homeschoolers",
+    "description": "A weekly homeschool drop-in for kids. Each Wednesday afternoon…",
+    "type": "one-time",
+    "startDate": "2027-01-27T13:00:00",
+    "endDate": "2027-01-27T14:30:00",
+    "venue": "Lake Accotink Park",
+    "address": "7500 Accotink Park Rd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7926,
+      "lng": -77.2203
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 12
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/lake-accotink/wildschool-wednesdays-homeschoolers/012727",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "animal-feeding-jan27",
+    "title": "Animal Feeding",
+    "description": "It's dinner time at the nature center and worms and insects are on…",
+    "type": "one-time",
+    "startDate": "2027-01-27T16:30:00",
+    "endDate": "2027-01-27T18:00:00",
+    "venue": "Hidden Pond Nature Center",
+    "address": "8511 Greeley Blvd",
+    "city": "Springfield",
+    "coordinates": {
+      "lat": 38.7867,
+      "lng": -77.2267
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-pond/animal-feeding/012727",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "sunrise-cinema-in-the-garden-h-jan29",
+    "title": "Sunrise Cinema in the Garden - Hoppers",
+    "description": "Explore the tropical plants in the glasshouse then step into a cozy…",
+    "type": "one-time",
+    "startDate": "2027-01-29T10:00:00",
+    "endDate": "2027-01-29T11:30:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 0,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/sunrise-cinema-hoppers/012927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "animal-tea-party-jan29",
+    "title": "Animal Tea Party",
+    "description": "Join us for a cozy tea party on the farm. Bring your favorite…",
+    "type": "one-time",
+    "startDate": "2027-01-29T14:00:00",
+    "endDate": "2027-01-29T15:30:00",
+    "venue": "Frying Pan Farm Park",
+    "address": "2709 West Ox Rd",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9289,
+      "lng": -77.3506
+    },
+    "activityTypes": [
+      "nature",
+      "arts"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 7
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/animal-tea-party/012927",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "world-wetlands-day-sketch-hike-jan30",
+    "title": "World Wetlands Day Sketch Hike",
+    "description": "Celebrate World Wetlands Day by joining park naturalist and artist…",
+    "type": "one-time",
+    "startDate": "2027-01-30T10:00:00",
+    "endDate": "2027-01-30T11:30:00",
+    "venue": "Huntley Meadows Park",
+    "address": "3701 Lockheed Blvd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7567,
+      "lng": -77.0989
+    },
+    "activityTypes": [
+      "nature",
+      "arts",
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 10,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/world-wetlands-day-sketch-hike/013027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "animal-tea-party-jan30",
+    "title": "Animal Tea Party",
+    "description": "Join us for a cozy tea party on the farm. Bring your favorite…",
+    "type": "one-time",
+    "startDate": "2027-01-30T11:00:00",
+    "endDate": "2027-01-30T12:30:00",
+    "venue": "Frying Pan Farm Park",
+    "address": "2709 West Ox Rd",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9289,
+      "lng": -77.3506
+    },
+    "activityTypes": [
+      "nature",
+      "arts"
+    ],
+    "ageRange": {
+      "min": 4,
+      "max": 7
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/animal-tea-party/013027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "conservation-escape-room-jan30",
+    "title": "Conservation Escape Room",
+    "description": "The local ecosystem is unraveling and needs your help. Work in teams…",
+    "type": "one-time",
+    "startDate": "2027-01-30T15:00:00",
+    "endDate": "2027-01-30T16:30:00",
+    "venue": "Green Spring Gardens",
+    "address": "4603 Green Spring Rd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7874,
+      "lng": -77.1153
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 13,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/green-spring/conservation-escape-room/013027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "historic-radios-on-the-farm-jan30",
+    "title": "Historic Radios on the Farm",
+    "description": "Few things improved the daily life of the farm family more than the…",
+    "type": "one-time",
+    "startDate": "2027-01-30T16:00:00",
+    "endDate": "2027-01-30T17:30:00",
+    "venue": "Frying Pan Farm Park",
+    "address": "2709 West Ox Rd",
+    "city": "Herndon",
+    "coordinates": {
+      "lat": 38.9289,
+      "lng": -77.3506
+    },
+    "activityTypes": [
+      "history"
+    ],
+    "ageRange": {
+      "min": 14,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/frying-pan-park/historic-radios/013027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "family-owl-outing-jan30",
+    "title": "Family Owl Outing",
+    "description": "Discover the secret world of owls. Learn what makes these raptors…",
+    "type": "one-time",
+    "startDate": "2027-01-30T17:45:00",
+    "endDate": "2027-01-30T19:15:00",
+    "venue": "Huntley Meadows Park",
+    "address": "3701 Lockheed Blvd",
+    "city": "Alexandria",
+    "coordinates": {
+      "lat": 38.7567,
+      "lng": -77.0989
+    },
+    "activityTypes": [
+      "nature",
+      "educational"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/huntley-meadows/family-owl-outing/013027",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "candle-making-by-campfire-jan31",
+    "title": "Candle Making by Campfire",
+    "description": "Enjoy the warmth of a campfire while you create a hand-dipped candle…",
+    "type": "one-time",
+    "startDate": "2027-01-31T10:00:00",
+    "endDate": "2027-01-31T11:30:00",
+    "venue": "Burke Lake Park",
+    "address": "7315 Ox Rd",
+    "city": "Fairfax Station",
+    "coordinates": {
+      "lat": 38.7598,
+      "lng": -77.2969
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/burke-lake/candle-making-campfire/013127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "caribbean-reef-puppet-show-jan31",
+    "title": "Caribbean Reef Puppet Show",
+    "description": "Join an octopus, ray, shark, lobster and all their friends in this…",
+    "type": "one-time",
+    "startDate": "2027-01-31T15:00:00",
+    "endDate": "2027-01-31T16:30:00",
+    "venue": "Hidden Oaks Nature Center",
+    "address": "7701 Royce St",
+    "city": "Annandale",
+    "coordinates": {
+      "lat": 38.8302,
+      "lng": -77.2006
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 3,
+      "max": 7
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/hidden-oaks/caribbean-reef-puppet-show/013127",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "exploring-mysterious-moons-of--feb01",
+    "title": "Exploring Mysterious Moons of our Solar System",
+    "description": "Take a tour of some of the most exciting moons orbiting the planets…",
+    "type": "one-time",
+    "startDate": "2027-02-01T19:30:00",
+    "endDate": "2027-02-01T21:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "educational"
+    ],
+    "ageRange": {
+      "min": 8,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 1,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/exploring-mysterious-moons-solar-system/020126",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "nature-tots-feb03",
+    "title": "Nature Tots",
+    "description": "Bring your toddler to explore nature through sight, sound, smell and…",
+    "type": "one-time",
+    "startDate": "2027-02-03T10:00:00",
+    "endDate": "2027-02-03T11:30:00",
+    "venue": "Eclawrence",
+    "address": "Fairfax County",
+    "city": "Fairfax",
+    "coordinates": {
+      "lat": 38.8462,
+      "lng": -77.3064
+    },
+    "activityTypes": [
+      "nature"
+    ],
+    "ageRange": {
+      "min": 1,
+      "max": 3
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 3,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/eclawrence/nature-tots/020326",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
+  },
+  {
+    "id": "planet-adventure-night-feb04",
+    "title": "Planet Adventure Night",
+    "description": "This program is a tour of the planets and moons of our Solar System…",
+    "type": "one-time",
+    "startDate": "2027-02-04T18:30:00",
+    "endDate": "2027-02-04T20:00:00",
+    "venue": "Turner Farm",
+    "address": "925 Springvale Rd",
+    "city": "Great Falls",
+    "coordinates": {
+      "lat": 38.9728,
+      "lng": -77.2867
+    },
+    "activityTypes": [
+      "adventure"
+    ],
+    "ageRange": {
+      "min": 6,
+      "max": 99
+    },
+    "cost": {
+      "amount": 8,
+      "per": "person"
+    },
+    "exhaustionRating": 4,
+    "sourceUrl": "https://www.fairfaxcounty.gov/parks/turner-farm/planet-adventure-night/020427",
+    "source": "fairfax-parks",
+    "lastUpdated": "2027-01-01"
   }
 ]
